@@ -170,14 +170,25 @@ p{margin:0}
 
 /* ---------- Foto inteira ---------- */
 .bleed{position:relative;height:100svh;min-height:420px;overflow:hidden;background:var(--ink);margin:0;padding:0}
-.bleed img{width:100%;height:100%;object-fit:cover;object-position:50% 40%}
+.bleed-ph{position:absolute;inset:0;overflow:hidden}
+.bleed img{width:100%;height:100%;object-fit:cover;object-position:50% 28%}
 @supports (animation-timeline: view()){
   @media (prefers-reduced-motion: no-preference){
     .bleed img{animation:drift linear both;animation-timeline:view()}
     @keyframes drift{from{transform:scale(1.12) translateY(-3%)}to{transform:scale(1) translateY(3%)}}
   }
 }
-.bleed figcaption{position:absolute;left:var(--m);bottom:28px;max-width:40ch;font-size:var(--s-small);color:var(--paper);background:rgba(14,13,15,.72);padding:10px 14px;border-radius:4px}
+.bleed figcaption{position:absolute;left:var(--m);right:var(--m);bottom:28px;max-width:30ch;color:var(--paper);background:rgba(14,13,15,.72);padding:14px 16px;border-radius:4px}
+.cap-big{display:block;font-family:var(--serif);font-weight:500;font-size:clamp(1.375rem, min(2.6vw, 5.4svh), 2.25rem);line-height:1.12;letter-spacing:-0.01em}
+.cap-s{display:block;margin-top:8px;font-size:var(--s-small);color:var(--smoke-d)}
+/* PC: foto vertical na metade esquerda, nítida; legenda grande na direita */
+@media (min-width:721px){
+  .bleed{display:grid;grid-template-columns:1fr 1fr;align-items:center}
+  .bleed-ph{position:relative;inset:auto;height:100%;min-height:inherit}
+  .bleed figcaption{position:static;background:none;padding:0 var(--m);max-width:none}
+  .cap-big{font-size:clamp(2rem, min(1.4rem + 2.6vw, 8svh), 4rem);line-height:1.04;max-width:16ch}
+  .cap-s{margin-top:clamp(12px,2.4svh,24px)}
+}
 
 /* ---------- Público ---------- */
 .aud-top{display:grid;grid-template-columns:5fr 7fr;gap:clamp(40px,6vw,120px);align-items:center}
@@ -348,14 +359,17 @@ footer .meta a:hover{color:var(--gold)}
   .menu-btn{display:block}
   .hide-s{display:none}
   .hero{padding:0}
-  .hero-body{display:flex;flex-direction:column;padding-top:clamp(12px,3svh,28px);gap:clamp(20px,4svh,40px)}
+  .hero-body{display:flex;flex-direction:column;padding-top:clamp(8px,2.4svh,28px);gap:clamp(14px,3.4svh,40px)}
+  .hero h1{font-size:clamp(2.125rem, 9.4svh, 2.75rem)}
+  .nav{padding-block:14px}
   .hero-body > div{display:contents}
   .hero h1{order:0}.hero .lead{order:1}.hero-stats{order:2}.hero .acts{order:3;margin-top:0}
   .hero .lead{margin-top:0}
   .hero-stats{grid-template-columns:1fr 1fr;gap:16px}
   .hero-stats li:first-child{grid-column:1/-1}
-  .hero-foot{min-height:30vw}
-  .giant{font-size:58vw;left:-4vw}
+  /* "Isabelle" inteira: a palavra mede 2,57x a fonte, então cabe entre as margens */
+  .giant{font-size:calc((100vw - 2 * var(--m)) / 2.62);left:var(--m);bottom:-0.06em}
+  .hero-foot{min-height:calc((100vw - 2 * var(--m)) / 2.62 * .82)}
 
   .stats{row-gap:14px}
   .figure .big{font-size:min(30vw, 11.5svh)}
@@ -394,7 +408,7 @@ footer .meta a:hover{color:var(--gold)}
   .nudge{display:none}
   .reel-row{grid-auto-columns:80vw}
 
-  .bleed figcaption{bottom:20px}
+  .bleed figcaption{bottom:20px;max-width:none}
 
   .aud-cols{display:grid;grid-template-columns:none;grid-auto-flow:column;grid-auto-columns:82vw;gap:32px;margin-inline:calc(var(--m) * -1);padding:0 var(--m) 12px;scroll-padding-inline:var(--m)}
   .bars li{grid-template-columns:6.4em 1fr 3.4em;gap:10px}
@@ -571,8 +585,8 @@ footer .meta a:hover{color:var(--gold)}
 </section>
 
 <figure class="bleed screen">
-  <img src="img/cena-quebra.jpg" width="1313" height="864" alt="Isabelle sentada no chão do palco, com as mãos na cabeça, em uma cena de choro sob luz quente" loading="lazy">
-  <figcaption>Em cena. Antes da tela, foram nove anos de palco.</figcaption>
+  <div class="bleed-ph"><img src="img/retrato-vestido.jpg" width="900" height="1600" alt="Retrato de Isabelle Alves, de cabelo cacheado e vestido claro de babados, ao ar livre na luz dourada do fim da tarde" loading="lazy"></div>
+  <figcaption><span class="cap-big">Antes da tela, foram nove anos de palco.</span><span class="cap-s">Isabelle Alves, Rio de Janeiro.</span></figcaption>
 </figure>
 
 <!-- ============ PÚBLICO ============ -->
