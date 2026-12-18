@@ -6,7 +6,7 @@
 <title>Isabelle Alves · Poesia falada, números e parcerias</title>
 <meta name="description" content="Isabelle Alves (@poetisabelle_), poeta, atriz e autora de Ninguém Nota Quando Eu Quebro. 152.921 seguidores e mais de 19 milhões de visualizações em 12 meses. Media kit e contato para parcerias.">
 <meta name="theme-color" content="#0E0D0F">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-Du+OJKJSbdUgz5nrHeWWINvez6XKDDU/tyj/5c2uvwo='; style-src 'self' 'unsafe-inline' https://api.fontshare.com; font-src https://cdn.fontshare.com; img-src 'self'; frame-src https://www.instagram.com; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'; upgrade-insecure-requests">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-Du+OJKJSbdUgz5nrHeWWINvez6XKDDU/tyj/5c2uvwo='; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self'; frame-src https://www.instagram.com; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'; upgrade-insecure-requests">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <meta property="og:title" content="Isabelle Alves · Poesia falada sobre o que ninguém vê">
 <meta property="og:description" content="152.921 seguidores, 19 milhões de visualizações em 12 meses. Media kit e parcerias.">
@@ -14,22 +14,24 @@
 <meta property="og:url" content="https://mateussachinho.github.io/isabelle-alves/">
 <meta property="og:type" content="website">
 <link rel="canonical" href="https://mateussachinho.github.io/isabelle-alves/">
-<link rel="preconnect" href="https://api.fontshare.com">
-<link rel="preconnect" href="https://cdn.fontshare.com" crossorigin>
-<link href="https://api.fontshare.com/v2/css?f[]=sentient@300,400,401,500&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Inter:wght@300;400;500;600&family=Caveat:wght@500&display=swap" rel="stylesheet">
 <style>
 :root{
   --paper:#F4EFE8; --paper-2:#EAE3D9; --ink:#0E0D0F; --ink-2:#1A181B;
   --wine:#7A2E3A; --gold:#C6A15B; --rose:#A8505F; --smoke:#5F5A5C; --smoke-d:#A9A2A0; --night:#1B2238;
-  --serif:"Sentient", "Iowan Old Style", Georgia, serif;
-  --sans:-apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  --serif:"Cormorant Garamond", "Iowan Old Style", Georgia, serif;
+  --sans:"Inter", -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
   --m:clamp(20px, 4vw, 56px);
-  --gap:clamp(120px, 14vw, 200px);
+  /* tudo abaixo encolhe pela largura E pela altura da tela, para cada tela caber inteira */
+  --pad:clamp(28px, 6svh, 80px);
   --s-small:clamp(0.875rem, 0.85rem + 0.1vw, 0.9375rem);
-  --s-body:clamp(1.0625rem, 1rem + 0.3vw, 1.1875rem);
-  --s-lead:clamp(1.25rem, 1.05rem + 0.8vw, 1.75rem);
-  --s-head:clamp(2.25rem, 1.4rem + 3.6vw, 4.75rem);
-  --s-display:clamp(6rem, 2rem + 16vw, 17.5rem);
+  --s-body:clamp(1rem, min(0.95rem + 0.3vw, 2.6svh), 1.1875rem);
+  --s-lead:clamp(1.125rem, min(1.05rem + 0.8vw, 3.9svh), 1.75rem);
+  --s-h2:clamp(2rem, min(1.6rem + 2.8vw, 6.9svh), 3.5rem);
+  --s-head:clamp(2.25rem, min(1.5rem + 3.9vw, 8.6svh), 5.125rem);
+  --hand:"Caveat", "Segoe Print", cursive;
   --ease:cubic-bezier(.2,.7,.2,1);
 }
 *,*::before,*::after{box-sizing:border-box}
@@ -37,13 +39,12 @@ html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
 body{margin:0;background:var(--paper);color:var(--ink);font:400 var(--s-body)/1.55 var(--sans);-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
 img{display:block;max-width:100%;height:auto}
 a{color:inherit}
-h1,h2,h3{font-family:var(--serif);font-weight:300;letter-spacing:-0.02em;line-height:1.02;margin:0;text-wrap:balance}
+h1,h2,h3{font-family:var(--serif);font-weight:500;letter-spacing:-0.015em;line-height:1.02;margin:0;text-wrap:balance}
 p{margin:0}
 .num{font-variant-numeric:tabular-nums lining-nums}
 ::selection{background:var(--wine);color:var(--paper)}
 :focus-visible{outline:2px solid var(--gold);outline-offset:3px;border-radius:2px}
 .wrap{padding-inline:var(--m)}
-.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
 .dark{background:var(--ink);color:var(--paper)}
 .btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 28px;border-radius:999px;background:var(--wine);color:var(--paper);font:500 var(--s-body)/1 var(--sans);text-decoration:none;border:0;cursor:pointer;transition:background .2s var(--ease), transform .2s var(--ease)}
 .btn:hover{background:var(--rose)}
@@ -54,104 +55,121 @@ p{margin:0}
 .tlink:hover{color:var(--rose)}
 .dark .tlink:hover{color:var(--gold)}
 
+/* ---------- Telas ---------- */
+.screen{min-height:100svh;display:flex;flex-direction:column;justify-content:center;padding-block:var(--pad);position:relative}
+.swipe{overflow-x:auto;overscroll-behavior-x:contain;scroll-snap-type:x mandatory;scrollbar-width:thin;scrollbar-color:#BDB4AA transparent}
+.swipe > *{scroll-snap-align:start}
+/* uma faixa que desliza não pode alargar a coluna em que está */
+.stats > *,.picker > *,.aud-top > *,.book > *,.deal-a > *,.deal-b > *,.traj > *{min-width:0}
+.dark .swipe{scrollbar-color:#3A363B transparent}
+@media (min-width:1025px) and (min-height:540px){
+  html{scroll-snap-type:y mandatory}
+  .screen{scroll-snap-align:start;scroll-snap-stop:always}
+  footer{scroll-snap-align:end}
+}
+
 /* ---------- Hero ---------- */
-.hero{position:relative;min-height:100svh;overflow:hidden;display:flex;flex-direction:column}
+.hero{overflow:hidden;padding:0;justify-content:flex-start}
 .nav{display:flex;justify-content:space-between;align-items:center;padding:22px var(--m);font-size:var(--s-small);position:relative;z-index:3}
 .wordmark{font-family:var(--serif);font-size:1.25rem;letter-spacing:-0.01em;text-decoration:none}
 .nav ul{display:flex;gap:28px;list-style:none;margin:0;padding:0}
 .nav ul a{text-decoration:none;color:var(--smoke-d);transition:color .2s;padding:12px 0}
 .nav ul a:hover{color:var(--paper)}
 .menu-btn{display:none;background:none;border:0;color:var(--paper);font:500 var(--s-small)/1 var(--sans);min-height:44px;padding:0 4px;cursor:pointer}
-.hero-body{position:relative;z-index:2;display:grid;grid-template-columns:8fr 4fr;gap:48px;padding:clamp(32px,6vh,80px) var(--m) 48px;align-items:start}
-.hero h1{font-size:clamp(2.5rem, 1rem + 4.6vw, 5.5rem);max-width:16ch}
-.hero .lead{font-size:var(--s-lead);line-height:1.4;max-width:30ch;margin-top:36px;color:var(--paper)}
-.hero .acts{display:flex;flex-wrap:wrap;gap:16px 28px;align-items:center;margin-top:36px}
-.hero-stats{list-style:none;margin:0;padding:0;display:grid;gap:28px;padding-top:12px}
+.hero-body{position:relative;z-index:2;display:grid;grid-template-columns:8fr 4fr;gap:48px;padding:clamp(12px,4svh,72px) var(--m) 0;align-items:start}
+.hero h1{font-size:clamp(2.5rem, min(1.1rem + 5vw, 9.4svh), 6rem);max-width:16ch}
+.hero .lead{font-size:var(--s-lead);line-height:1.4;max-width:30ch;margin-top:clamp(16px,3.6svh,36px)}
+.hero .acts{display:flex;flex-wrap:wrap;gap:16px 28px;align-items:center;margin-top:clamp(16px,3.6svh,36px)}
+.hero-stats{list-style:none;margin:0;padding:12px 0 0;display:grid;gap:clamp(14px,3svh,28px)}
 .hero-stats li{display:grid;gap:4px}
-.hero-stats b{font-family:var(--serif);font-weight:300;font-size:clamp(2.5rem,1.5rem + 2.6vw,4.25rem);line-height:1;color:var(--gold);letter-spacing:-0.02em}
+.hero-stats b{font-family:var(--serif);font-weight:300;font-size:clamp(2rem, min(1.5rem + 2.6vw, 7svh), 4.25rem);line-height:1;color:var(--gold);letter-spacing:-0.02em}
 .hero-stats span{font-size:var(--s-small);color:var(--smoke-d)}
-.giant{position:absolute;left:-3vw;bottom:-0.17em;margin:0;font-family:var(--serif);font-weight:300;font-size:clamp(200px,31vw,620px);line-height:.8;letter-spacing:-0.045em;white-space:nowrap;color:var(--wine);z-index:1;pointer-events:none;transform-origin:30% 100%}
+.hero-foot{flex:1;min-height:clamp(100px,19svh,320px)}
+.giant{position:absolute;left:-3vw;bottom:-0.17em;margin:0;font-family:var(--serif);font-weight:300;font-size:clamp(150px, min(31vw, 44svh), 620px);line-height:.8;letter-spacing:-0.045em;white-space:nowrap;color:var(--wine);z-index:1;pointer-events:none;transform-origin:30% 100%}
 @supports (animation-timeline: view()){
   @media (prefers-reduced-motion: no-preference){
     .giant{animation:sink linear both;animation-timeline:view();animation-range:exit 0% exit 90%}
     @keyframes sink{to{transform:scale(.93) translateY(4%)}}
   }
 }
-.hero-foot{margin-top:auto;height:clamp(180px,24vw,440px)}
 
 /* ---------- Números ---------- */
-.stats{padding-block:var(--gap) calc(var(--gap) * .8);display:grid;grid-template-columns:7fr 5fr;gap:48px clamp(32px,5vw,96px)}
-.stats h2{font-size:clamp(2.25rem,1.5rem + 2.6vw,3.25rem);max-width:15ch;grid-column:1/-1}
-.figure{align-self:end;margin-top:clamp(64px,16vh,200px)}
-.figure .big{font-family:var(--serif);font-weight:300;font-size:var(--s-display);line-height:.8;letter-spacing:-0.05em;color:var(--wine);display:flex;align-items:flex-start}
+.stats{display:grid;grid-template-columns:7fr 5fr;column-gap:clamp(32px,5vw,96px);row-gap:clamp(12px,3svh,48px);align-content:center}
+.stats h2{font-size:var(--s-h2);grid-column:1/-1}
+.figure{align-self:end}
+.figure .big{font-family:var(--serif);font-weight:300;font-size:clamp(5rem, min(2rem + 16vw, 31svh), 17.5rem);line-height:.8;letter-spacing:-0.05em;color:var(--wine);display:flex;align-items:flex-start}
 .figure .big sup{font-size:.3em;line-height:1;margin-left:.12em;margin-top:.08em;letter-spacing:-0.02em}
-.figure p{margin-top:28px;max-width:34ch}
-.ledger{align-self:end;margin:0;display:grid;gap:0}
-.ledger div{display:grid;grid-template-columns:auto 1fr;align-items:baseline;gap:20px;padding:16px 0}
-.ledger div:nth-child(odd){background:transparent}
+.figure p{margin-top:clamp(12px,3svh,28px);max-width:34ch}
+.ledger{align-self:end;margin:0;display:grid}
+.ledger div{display:grid;grid-template-columns:auto 1fr;align-items:baseline;gap:20px;padding:clamp(3px,1svh,16px) 0}
 .ledger dt{order:2;font-size:var(--s-body);color:var(--ink)}
-.ledger dd{margin:0;font-family:var(--serif);font-weight:300;font-size:clamp(2rem,1.4rem + 1.8vw,3rem);line-height:1;letter-spacing:-0.02em;min-width:5.2ch}
+.ledger dd{margin:0;font-family:var(--serif);font-weight:300;font-size:clamp(1.75rem, min(1.4rem + 1.8vw, 5.4svh), 3rem);line-height:1;letter-spacing:-0.02em;min-width:5.2ch}
 .ledger small{display:block;font-size:var(--s-small);color:var(--smoke)}
-.source{grid-column:1/-1;font-size:var(--s-small);color:var(--smoke);margin-top:24px;max-width:75ch}
+.source{grid-column:1/-1;font-size:var(--s-small);color:var(--smoke);max-width:75ch}
 
 /* ---------- Crescimento ---------- */
-.growth{padding-top:calc(var(--gap) * .6)}
+.growth{padding-bottom:clamp(16px,3svh,40px)}
 .growth-head{display:grid;grid-template-columns:repeat(12,1fr);gap:24px;align-items:start}
-.growth-head h2{grid-column:1/6;font-size:clamp(2.25rem,1.5rem + 2.6vw,3.25rem)}
+.growth-head h2{grid-column:1/6;font-size:var(--s-h2)}
 .growth-head p{grid-column:7/13;max-width:56ch}
-.specimens{display:grid;grid-template-columns:1fr 1fr;margin-top:12vh}
-.spec{height:clamp(260px,30vw,460px);overflow:hidden;padding:28px var(--m) 0;position:relative}
-.spec-caps{display:grid;grid-template-columns:1fr 1fr;gap:var(--m);padding-block:20px 0;font-size:var(--s-small);color:var(--smoke)}
-.spec-caps p:last-child{padding-left:var(--m)}
-.spec .v{font-family:var(--serif);font-weight:300;font-size:clamp(180px,30vw,520px);line-height:.8;letter-spacing:-0.05em;display:block;margin-top:8px}
+.specimens{flex:1;display:grid;grid-template-columns:1fr 1fr;min-height:clamp(160px,30svh,460px);margin-top:clamp(24px,5svh,80px)}
+.spec{overflow:hidden;padding:clamp(16px,3svh,28px) var(--m) 0;position:relative}
+.spec .v{font-family:var(--serif);font-weight:300;font-size:clamp(140px, min(30vw, 44svh), 520px);line-height:.8;letter-spacing:-0.05em;display:block}
 .spec.after{background:var(--ink);color:var(--gold)}
 .spec.before{background:var(--paper-2)}
+.spec-caps{display:grid;grid-template-columns:1fr 1fr;gap:var(--m);padding-top:clamp(10px,2svh,20px);font-size:var(--s-small);color:var(--smoke)}
+.spec-caps p:last-child{padding-left:var(--m)}
 
 /* ---------- Reels ---------- */
-.reels{padding-block:var(--gap)}
 .reels-head{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:end}
 .reels-head h2{font-size:var(--s-head);max-width:12ch}
-.reels-head p{font-size:var(--s-lead);line-height:1.4;max-width:32ch;color:var(--paper)}
-.picker{display:grid;grid-template-columns:5fr 7fr;gap:clamp(32px,5vw,96px);margin-top:72px;align-items:start}
+.reels-head p{font-size:var(--s-lead);line-height:1.4;max-width:32ch}
+.pairs{display:grid;grid-template-columns:repeat(3,1fr);gap:48px;margin-top:clamp(40px,10svh,160px)}
+.pairs b{display:block;font-family:var(--serif);font-weight:300;font-size:clamp(3rem, min(2rem + 3.6vw, 13svh), 7rem);line-height:.9;letter-spacing:-0.04em;color:var(--gold)}
+.pairs p{margin-top:clamp(10px,2svh,16px);max-width:30ch}
+
+.picker{display:grid;grid-template-columns:5fr 7fr;gap:clamp(32px,5vw,96px);align-items:center}
+.pick-l h3{font-size:var(--s-h2);margin-bottom:clamp(12px,2.4svh,28px)}
 .rlist{list-style:none;margin:0;padding:0}
-.rlist button{all:unset;box-sizing:border-box;display:grid;grid-template-columns:5.2em 1fr auto;gap:16px;width:100%;min-height:56px;padding:14px 16px;cursor:pointer;color:var(--smoke-d);border-radius:4px;transition:color .2s, background .2s}
+.rlist button{all:unset;box-sizing:border-box;display:grid;grid-template-columns:4.2em 1fr auto;gap:14px;width:100%;min-height:44px;padding:clamp(6px,1.2svh,14px) 14px;cursor:pointer;color:var(--smoke-d);border-radius:4px;transition:color .2s, background .2s}
 .rlist button:hover{color:var(--paper);background:var(--ink-2)}
 .rlist button[aria-pressed="true"]{color:var(--paper);background:var(--ink-2)}
 .rlist button[aria-pressed="true"] .rv{color:var(--gold)}
 .rlist button:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
 .rlist .rd{font-size:var(--s-small);padding-top:3px}
-.rlist .rt{font-size:var(--s-body);line-height:1.35}
+.rlist .rt{font-size:var(--s-body);line-height:1.3}
 .rlist .rv{font-size:var(--s-small);padding-top:3px;text-align:right}
-.panel{background:var(--ink-2);padding:clamp(24px,3.5vw,48px);border-radius:4px;position:sticky;top:24px}
-.panel q{display:block;font-family:var(--serif);font-weight:300;font-size:clamp(1.5rem,1.1rem + 1.2vw,2.25rem);line-height:1.15;letter-spacing:-0.01em;max-width:24ch;quotes:"“" "”"}
-.panel .when{font-size:var(--s-small);color:var(--smoke-d);margin-top:12px}
-.panel .pv{font-family:var(--serif);font-weight:300;font-size:clamp(4rem,2rem + 6vw,8.5rem);line-height:.85;letter-spacing:-0.045em;color:var(--gold);margin-top:40px}
-.panel .pvl{font-size:var(--s-small);color:var(--smoke-d);margin-top:10px}
-.pgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:28px 24px;margin:40px 0 0}
-.pgrid dt{font-size:var(--s-small);color:var(--smoke-d)}
-.pgrid dd{margin:4px 0 0;font-family:var(--serif);font-weight:300;font-size:clamp(1.5rem,1.2rem + 0.8vw,2rem);line-height:1.1}
-.bar{margin-top:36px}
+.panel{background:var(--ink-2);padding:clamp(20px,3.6svh,48px);border-radius:4px}
+.panel q{display:block;font-family:var(--serif);font-weight:300;font-size:clamp(1.375rem, min(1.1rem + 1.2vw, 4.4svh), 2.25rem);line-height:1.12;letter-spacing:0;font-style:italic;font-weight:500;max-width:24ch;quotes:"“" "”"}
+.panel .when{font-size:var(--s-small);color:var(--smoke-d);margin-top:8px}
+.panel .pv{font-family:var(--serif);font-weight:300;font-size:clamp(3rem, min(2rem + 6vw, 13svh), 8.5rem);line-height:.85;letter-spacing:-0.045em;color:var(--gold);margin-top:clamp(14px,3.6svh,40px)}
+.panel .pvl{font-size:var(--s-small);color:var(--smoke-d);margin-top:8px}
+.pgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(12px,2.4svh,28px) 24px;margin:clamp(14px,3.6svh,40px) 0 0}
+.pgrid > div{display:flex;flex-direction:column-reverse;justify-content:flex-end}
+.pgrid dt{font-size:var(--s-small);color:var(--smoke-d);margin-top:4px}
+.pgrid dd{margin:0;font-family:var(--serif);font-weight:300;font-size:clamp(1.25rem, min(1.2rem + .8vw, 4.2svh), 2rem);line-height:1.1}
+.bar{margin-top:clamp(14px,3.4svh,36px)}
 .bar .track{height:10px;background:#2A272B;border-radius:5px;overflow:hidden;margin-top:10px}
 .bar .fill{height:100%;background:var(--gold);border-radius:5px;transform-origin:left;transition:transform .6s var(--ease)}
 .bar p{font-size:var(--s-small);color:var(--smoke-d)}
 .bar p b{color:var(--paper);font-weight:500}
-.panel .foot{display:flex;flex-wrap:wrap;gap:16px 28px;align-items:center;justify-content:space-between;margin-top:36px}
+.panel .foot{display:flex;flex-wrap:wrap;gap:16px 28px;align-items:center;justify-content:space-between;margin-top:clamp(14px,3.4svh,36px)}
 .panel .note{font-size:var(--s-small);color:var(--smoke-d)}
-.pairs{display:grid;grid-template-columns:repeat(3,1fr);gap:48px;margin-top:clamp(96px,10vw,160px)}
-.pairs b{display:block;font-family:var(--serif);font-weight:300;font-size:clamp(3.25rem,2rem + 3.6vw,6rem);line-height:.9;letter-spacing:-0.04em;color:var(--gold)}
-.pairs p{margin-top:16px;max-width:30ch}
 
-.picks{margin-top:clamp(120px,12vw,180px)}
-.picks-head{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:end}
-.picks h3{font-size:clamp(2.25rem,1.5rem + 2.6vw,3.25rem)}
+.picks{height:100svh;min-height:540px;justify-content:flex-start}
+.picks-head{display:grid;grid-template-columns:1fr 1fr auto;gap:32px;align-items:end}
+.picks h3{font-size:var(--s-h2)}
 .picks-head p{font-size:var(--s-lead);line-height:1.4;max-width:30ch}
-.reel-row{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:16px;margin-top:48px}
-.reel-row a,.reel-row iframe{scroll-snap-align:start}
-.reel-row iframe{width:100%;height:clamp(560px,46vw,660px);border:0;border-radius:6px;background:var(--ink-2)}
-.reel-row a{display:flex;align-items:flex-end;min-height:560px;padding:24px;border-radius:6px;background:var(--ink-2);color:var(--paper);text-decoration:none}
+.nudge{display:flex;gap:10px}
+.nudge button{width:48px;height:48px;border-radius:50%;border:0;background:var(--ink-2);color:var(--paper);font:400 1.25rem/1 var(--sans);cursor:pointer;transition:background .2s, transform .2s var(--ease)}
+.nudge button:hover{background:var(--wine)}
+.nudge button:active{transform:scale(.94)}
+.reel-row{flex:1;min-height:0;margin-top:clamp(16px,3svh,40px);display:grid;grid-auto-flow:column;grid-auto-columns:clamp(250px, calc((100svh - 2 * var(--pad) - 120px - 254px) * .8), 340px);grid-template-rows:minmax(0,1fr);gap:16px;margin-inline:calc(var(--m) * -1);padding:0 var(--m) 10px;scroll-padding-inline:var(--m)}
+.reel-row iframe{width:100%;height:100%;border:0;border-radius:6px;background:var(--ink-2)}
+.reel-row a{display:flex;align-items:flex-end;padding:24px;border-radius:6px;background:var(--ink-2);color:var(--paper);text-decoration:none}
 
 /* ---------- Foto inteira ---------- */
-.bleed{position:relative;height:clamp(420px,82vh,900px);overflow:hidden;background:var(--ink)}
+.bleed{position:relative;height:100svh;min-height:420px;overflow:hidden;background:var(--ink);margin:0;padding:0}
 .bleed img{width:100%;height:100%;object-fit:cover;object-position:50% 40%}
 @supports (animation-timeline: view()){
   @media (prefers-reduced-motion: no-preference){
@@ -162,35 +180,33 @@ p{margin:0}
 .bleed figcaption{position:absolute;left:var(--m);bottom:28px;max-width:40ch;font-size:var(--s-small);color:var(--paper);background:rgba(14,13,15,.72);padding:10px 14px;border-radius:4px}
 
 /* ---------- Público ---------- */
-.aud{padding-block:var(--gap)}
-.aud-top{display:grid;grid-template-columns:5fr 7fr;gap:clamp(40px,6vw,120px);align-items:end}
+.aud-top{display:grid;grid-template-columns:5fr 7fr;gap:clamp(40px,6vw,120px);align-items:center}
 .aud h2{font-size:var(--s-head);max-width:12ch}
-.aud .women{margin-top:56px}
-.aud .women b{display:block;font-family:var(--serif);font-weight:300;font-size:clamp(5rem,2.5rem + 8vw,11rem);line-height:.82;letter-spacing:-0.05em;color:var(--wine)}
-.aud .women p{margin-top:20px;max-width:30ch}
+.aud .women{margin-top:clamp(20px,5svh,56px)}
+.aud .women b{display:block;font-family:var(--serif);font-weight:300;font-size:clamp(4.5rem, min(2.5rem + 8vw, 22svh), 11rem);line-height:.82;letter-spacing:-0.05em;color:var(--wine)}
+.aud .women p{margin-top:clamp(12px,2.6svh,20px);max-width:30ch}
 .chart h3,.col h3{font-family:var(--sans);font-weight:600;font-size:var(--s-body);letter-spacing:0;line-height:1.3}
 .chart .sub,.col .sub{font-size:var(--s-small);color:var(--smoke);margin-top:4px}
-.bars{list-style:none;margin:24px 0 0;padding:0;display:grid;gap:10px}
+.bars{list-style:none;margin:clamp(12px,2.6svh,24px) 0 0;padding:0;display:grid;gap:clamp(6px,1.2svh,10px)}
 .bars li{display:grid;grid-template-columns:7.5em 1fr 3.6em;gap:14px;align-items:center;font-size:var(--s-small)}
-.bars .t{height:22px;background:var(--paper-2);border-radius:3px;overflow:hidden}
+.bars .t{height:clamp(14px,2.8svh,22px);background:var(--paper-2);border-radius:3px;overflow:hidden}
 .bars .f{height:100%;background:#BDB4AA;border-radius:3px;transform-origin:left}
 .bars .hi .f{background:var(--wine)}
 .bars .hi{font-weight:600}
 .bars .p{text-align:right}
-.aud-cols{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(32px,5vw,80px);margin-top:clamp(96px,10vw,140px)}
-.col h3.peak{font-family:var(--serif);font-weight:300;font-size:clamp(2.25rem,1.6rem + 1.8vw,3.25rem);line-height:1.05;letter-spacing:-0.03em;color:var(--wine)}
-.col .sub{margin-top:12px;font-size:var(--s-body);color:var(--ink);max-width:34ch}
-.rank{list-style:none;margin:20px 0 0;padding:0}
-.rank li{display:flex;justify-content:space-between;gap:16px;padding:9px 10px}
+.aud-cols{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(32px,5vw,80px)}
+.col h3.peak{font-family:var(--serif);font-weight:300;font-size:var(--s-h2);line-height:1.05;letter-spacing:-0.03em;color:var(--wine)}
+.col .sub{margin-top:clamp(8px,1.6svh,12px);font-size:var(--s-body);color:var(--ink);max-width:34ch}
+.rank{list-style:none;margin:clamp(12px,2.4svh,20px) 0 0;padding:0}
+.rank li{display:flex;justify-content:space-between;gap:16px;padding:clamp(5px,1.1svh,9px) 10px}
 .rank li:nth-child(odd){background:var(--paper-2)}
 .rank li span:last-child{font-variant-numeric:tabular-nums}
-.aud .source{margin-top:56px}
+.aud .source{margin-top:clamp(20px,4svh,56px)}
 
 /* ---------- Sobre ---------- */
-.about{padding-block:calc(var(--gap)*.7) calc(var(--gap)*.5)}
-.about h2{font-size:clamp(2.25rem,1.5rem + 2.6vw,3.25rem)}
-.story{margin-top:48px;columns:2;column-gap:clamp(40px,5vw,80px);font-family:var(--serif);font-weight:300;font-size:clamp(1.375rem,1rem + 1.1vw,1.875rem);line-height:1.28;letter-spacing:-0.005em;color:#2B282B;text-align:left;hyphens:manual}
-.story strong{font-weight:400;color:var(--ink)}
+.about h2{font-size:var(--s-h2)}
+.story{margin-top:clamp(20px,4svh,48px);columns:2;column-gap:clamp(40px,5vw,80px);font-family:var(--serif);font-weight:500;font-size:clamp(1.25rem, min(1.05rem + 1.2vw, 4svh), 2rem);line-height:1.28;letter-spacing:-0.005em;color:#2B282B;text-align:left}
+.story strong{font-weight:600;color:var(--ink)}
 .hl{padding:0 .12em;-webkit-box-decoration-break:clone;box-decoration-break:clone;border-radius:2px}
 .hl.w{background:var(--wine);color:var(--paper)}
 .hl.g{background:var(--gold);color:var(--ink)}
@@ -200,74 +216,74 @@ p{margin:0}
 .story a.hl:hover{background:var(--rose)}
 
 /* ---------- Palco ---------- */
-.stage{padding-block:calc(var(--gap)*.6) 0}
-.stage-head{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:end;padding-bottom:56px}
+.st-a{height:100svh;min-height:540px;justify-content:flex-start;padding-bottom:8px}
+.stage-head{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:end;padding-bottom:clamp(16px,3svh,48px)}
 .stage-head h2{font-size:var(--s-head);max-width:12ch}
 .stage-head p{max-width:46ch}
-.wall{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;padding:0 8px}
-.cell{aspect-ratio:1;position:relative;overflow:hidden;margin:0;display:flex;align-items:center;justify-content:center;border-radius:2px}
+.wall{flex:1;min-height:0;display:grid;grid-template-columns:repeat(6,1fr);grid-template-rows:repeat(2,minmax(0,1fr));gap:8px;padding:0 8px}
+.cell{container-type:size;position:relative;overflow:hidden;margin:0;display:flex;align-items:center;justify-content:center;border-radius:2px}
 .cell img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .8s var(--ease)}
 .cell:hover img{transform:scale(1.04)}
 .cell figcaption{position:absolute;left:12px;right:12px;bottom:12px;font-size:var(--s-small);line-height:1.3;text-align:center}
 .cell.ph figcaption{top:12px;bottom:auto;left:12px;right:auto;text-align:left;background:rgba(14,13,15,.74);color:var(--paper);padding:6px 10px;border-radius:3px;max-width:calc(100% - 24px)}
-.cell .w{font-family:var(--serif);font-weight:300;font-size:clamp(56px,8.4vw,150px);line-height:.9;letter-spacing:-0.04em;margin-bottom:.3em}
-.cell .w.sm{font-size:clamp(40px,5.6vw,100px)}
+.cell .w{font-family:var(--serif);font-weight:300;font-size:clamp(48px, min(8.4vw, 13svh), 150px);line-height:.9;letter-spacing:-0.04em;margin-bottom:.35em}
+.cell .w.sm{font-size:clamp(30px, min(3.6vw, 7.4svh), 90px)}
 .t-wine{background:var(--wine);color:var(--paper)}
 .t-ink{background:var(--ink);color:var(--gold)}
 .t-gold{background:var(--gold);color:var(--ink)}
 .t-night{background:var(--night);color:var(--paper)}
-.traj{padding-block:clamp(96px,9vw,140px) var(--gap)}
-.traj h3{font-size:clamp(2.5rem,1.6rem + 3vw,4.5rem);line-height:1}
-.traj h3 span{display:block;padding-left:16.6%}
-.traj table{width:100%;border-collapse:collapse;margin-top:72px;font-size:var(--s-body)}
-.traj th{text-align:left;font-weight:500;font-size:var(--s-small);color:var(--smoke);padding:0 16px 14px}
-.traj td{padding:14px 16px;vertical-align:top}
+.traj{display:grid;grid-template-columns:4fr 8fr;gap:clamp(32px,5vw,96px);align-items:center;align-content:center}
+.traj h3{font-size:clamp(2.25rem, min(1.6rem + 3vw, 9svh), 4.5rem);line-height:1}
+.traj h3 span{display:block}
+.traj table{width:100%;border-collapse:collapse;font-size:var(--s-small)}
+.traj th{text-align:left;font-weight:500;color:var(--smoke);padding:0 12px 10px}
+.traj td{padding:clamp(4px,.8svh,14px) 12px;vertical-align:top;line-height:1.3}
 .traj tbody tr:nth-child(odd){background:var(--paper-2)}
-.traj td:first-child{width:12%;font-variant-numeric:tabular-nums;color:var(--wine);font-weight:600}
-.traj td:nth-child(2){width:34%;font-weight:500}
+.traj td:first-child{width:13%;font-variant-numeric:tabular-nums;color:var(--wine);font-weight:600}
+.traj td:nth-child(2){width:32%;font-weight:500}
 .traj td:last-child{text-align:right;color:var(--smoke)}
 
 /* ---------- Livro ---------- */
-.book{padding-block:var(--gap);display:grid;grid-template-columns:7fr 5fr;gap:clamp(40px,6vw,120px);align-items:start}
-.book h2{font-size:clamp(2.5rem,1.2rem + 4vw,5.25rem);line-height:.98}
-.book .by{font-size:var(--s-lead);color:var(--smoke-d);margin-top:28px}
+.book{display:grid;grid-template-columns:7fr 5fr;gap:clamp(40px,6vw,120px);align-items:center;align-content:center}
+.book h2{font-size:clamp(2.25rem, min(1.2rem + 4vw, 9.4svh), 5.25rem);line-height:.98}
+.book .by{font-size:var(--s-lead);color:var(--smoke-d);margin-top:clamp(14px,3svh,28px)}
 .book .desc{font-size:var(--s-lead);line-height:1.45;max-width:34ch}
-.book dl{margin:44px 0 0}
-.book dl div{display:grid;grid-template-columns:1fr auto;gap:16px;padding:14px 0}
+.book dl{margin:clamp(16px,4svh,44px) 0 0}
+.book dl div{display:grid;grid-template-columns:1fr auto;gap:16px;padding:clamp(8px,1.6svh,14px) 0}
 .book dl div:nth-child(odd){background:var(--ink-2);margin-inline:-14px;padding-inline:14px;border-radius:3px}
 .book dt{color:var(--smoke-d);font-size:var(--s-small)}
 .book dd{margin:0;text-align:right;font-weight:500}
-.book .acts{display:flex;flex-wrap:wrap;gap:16px 28px;align-items:center;margin-top:44px}
+.book .acts{display:flex;flex-wrap:wrap;gap:16px 28px;align-items:center;margin-top:clamp(16px,4svh,44px)}
 
 /* ---------- Parcerias ---------- */
-.deal{padding-block:var(--gap)}
-.deal-head{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:end}
+.deal-a{display:grid;grid-template-columns:5fr 7fr;gap:clamp(40px,6vw,120px);align-items:center;align-content:center}
 .deal h2{font-size:var(--s-head)}
-.deal-head p{max-width:44ch}
-.fits{list-style:none;margin:80px 0 0;padding:0;font-family:var(--serif);font-weight:300;font-size:clamp(2rem,1rem + 3.6vw,4.5rem);line-height:1.08;letter-spacing:-0.025em}
+.deal-l p{margin-top:clamp(16px,3svh,28px);max-width:44ch}
+.deal-l .fits-note{color:var(--smoke);font-size:var(--s-small)}
+.fits{list-style:none;margin:0;padding:0;font-family:var(--serif);font-weight:300;font-size:clamp(1.5rem, min(1rem + 3vw, 6.4svh), 4.25rem);line-height:1.12;letter-spacing:-0.025em}
 .fits li{transition:color .2s, transform .3s var(--ease)}
 .fits li:hover{color:var(--wine);transform:translateX(10px)}
-.fits-note{margin-top:36px;color:var(--smoke);max-width:62ch}
-.formats{width:100%;border-collapse:collapse;margin-top:clamp(96px,10vw,140px)}
-.formats caption{text-align:left;font-family:var(--serif);font-weight:300;font-size:clamp(1.75rem,1.3rem + 1.4vw,2.5rem);letter-spacing:-0.015em;padding-bottom:28px}
-.formats th{text-align:left;font-weight:500;font-size:var(--s-small);color:var(--smoke);padding:0 16px 14px}
-.formats td{padding:16px;vertical-align:top;font-size:var(--s-body)}
+.deal-b{display:grid;grid-template-columns:8fr 4fr;gap:clamp(32px,5vw,96px);align-items:center;align-content:center}
+.formats{width:100%;border-collapse:collapse;font-size:var(--s-small)}
+.formats caption{text-align:left;font-family:var(--serif);font-weight:300;font-size:var(--s-h2);letter-spacing:-0.015em;padding-bottom:clamp(10px,2.4svh,28px)}
+.formats th{text-align:left;font-weight:500;color:var(--smoke);padding:0 14px 10px}
+.formats td{padding:clamp(6px,1.2svh,16px) 14px;vertical-align:top;line-height:1.4}
 .formats tbody tr:nth-child(odd){background:var(--paper-2)}
 .formats td:first-child{font-weight:600;width:24%}
 .formats td:last-child{color:var(--wine);font-weight:500;width:26%}
-.gets{display:grid;grid-template-columns:repeat(4,1fr);gap:40px;margin-top:clamp(80px,9vw,120px)}
-.gets b{display:block;font-family:var(--serif);font-weight:300;font-size:clamp(1.5rem,1.2rem + 1vw,2.125rem);line-height:1.1;letter-spacing:-0.01em;color:var(--wine)}
-.gets p{margin-top:12px}
+.gets{display:grid;gap:clamp(16px,3.4svh,40px)}
+.gets b{display:block;font-family:var(--serif);font-weight:300;font-size:clamp(1.25rem, min(1.2rem + 1vw, 4.2svh), 2.125rem);line-height:1.1;letter-spacing:-0.01em;color:var(--wine)}
+.gets p{margin-top:6px}
 
 /* ---------- Contato + rodapé ---------- */
-.contact{min-height:100svh;display:flex;flex-direction:column;padding-block:clamp(56px,8vh,96px) 40px}
+.contact{justify-content:flex-start}
 .contact h2{font-size:clamp(1.5rem,1.1rem + 1.2vw,2.25rem);max-width:22ch;line-height:1.15}
-.contact .say{margin-top:20px;max-width:46ch;color:var(--smoke-d)}
-.mail{margin-top:auto;padding-top:64px;display:block;text-decoration:none;font-family:var(--serif);font-weight:300;font-size:clamp(1.75rem,7.3vw,8.5rem);line-height:.95;letter-spacing:-0.045em;transition:color .25s;overflow-wrap:anywhere}
+.contact .say{margin-top:clamp(12px,2.4svh,20px);max-width:46ch;color:var(--smoke-d)}
+.mail{margin-top:auto;padding-top:clamp(24px,6svh,64px);display:block;text-decoration:none;font-family:var(--serif);font-weight:300;font-size:clamp(1.75rem, min(7.3vw, 15svh), 8.5rem);line-height:.95;letter-spacing:-0.045em;transition:color .25s;overflow-wrap:anywhere}
 .mail span{display:block}
 .mail:hover{color:var(--gold)}
-.contact .acts{display:flex;flex-wrap:wrap;gap:16px 28px;margin-top:40px;align-items:center}
-.contact-foot{display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap;margin-top:72px;font-size:var(--s-small);color:var(--smoke-d)}
+.contact .acts{display:flex;flex-wrap:wrap;gap:16px 28px;margin-top:clamp(20px,4svh,40px);align-items:center}
+.contact-foot{display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap;margin-top:clamp(24px,6svh,72px);font-size:var(--s-small);color:var(--smoke-d)}
 .contact-foot a{color:var(--paper);text-decoration:none;padding:12px 0}
 .contact-foot a:hover{color:var(--gold)}
 .contact-foot ul{display:flex;gap:28px;list-style:none;margin:0;padding:0;flex-wrap:wrap}
@@ -283,6 +299,20 @@ footer .meta a:hover{color:var(--gold)}
   }
 }
 
+/* ---------- Números em Inter ---------- */
+.hero-stats b,.figure .big,.ledger dd,.spec .v,.pairs b,.panel .pv,.pgrid dd,.aud .women b,.cell .w{font-family:var(--sans);font-weight:300;letter-spacing:-0.045em}
+.ledger dd,.pgrid dd,.hero-stats b{font-weight:400;letter-spacing:-0.025em}
+.figure .big sup{font-weight:400}
+.cell .w.sm{letter-spacing:-0.02em}
+@supports (font-size:1cqw){
+  .cell .w{font-size:min(52cqh, 80cqw)}
+  .cell .w.yr{font-size:min(40cqh, 30cqw)}
+  .cell .w.sm{font-size:min(30cqh, 21cqw)}
+}
+
+/* ---------- Assinatura manuscrita (só aqui) ---------- */
+.sig{font-family:var(--hand);font-weight:500;font-size:clamp(1.75rem, min(2.4vw, 5.4svh), 2.75rem);line-height:1;color:var(--wine);margin-top:clamp(12px,2.4svh,24px);transform:rotate(-3deg);transform-origin:left center;width:max-content}
+
 /* ---------- Entradas ---------- */
 @media (prefers-reduced-motion: no-preference){
   .js .rv-in{opacity:0;transform:translateY(24px);transition:opacity .8s var(--ease), transform .8s var(--ease);transition-delay:calc(var(--i,0) * 80ms)}
@@ -293,84 +323,120 @@ footer .meta a:hover{color:var(--gold)}
 
 /* ---------- Tablet ---------- */
 @media (max-width: 1024px){
-  .hero-body{grid-template-columns:1fr;gap:48px}
+  .hero-body{grid-template-columns:1fr;gap:clamp(24px,4svh,48px)}
+  .hero-body{display:flex;flex-direction:column}
+  .hero-body > div{display:contents}
+  .hero h1{order:0}.hero .lead{order:1;margin-top:0}.hero-stats{order:2}.hero .acts{order:3;margin-top:0}
   .hero-stats{grid-template-columns:repeat(3,1fr);gap:24px}
-  .stats{grid-template-columns:1fr}
-  .figure{margin-top:48px}
-  .picker{grid-template-columns:1fr}
-  .panel{position:static}
-  .aud-top{grid-template-columns:1fr}
+  .stats,.picker,.aud-top,.book,.deal-a,.deal-b,.traj{grid-template-columns:minmax(0,1fr)}
   .aud-cols{grid-template-columns:1fr 1fr}
-  .book{grid-template-columns:1fr}
-  .gets{grid-template-columns:1fr 1fr}
-  .growth-head h2{grid-column:1/-1}
-  .deal-head,.stage-head,.reels-head,.picks-head{grid-template-columns:1fr;gap:24px}
-  .reels-head p,.picks-head p,.stage-head p,.deal-head p{max-width:46ch}
+  .growth-head h2,.growth-head p{grid-column:1/-1}
+  .deal-head,.stage-head,.reels-head{grid-template-columns:1fr;gap:20px}
+  .picks-head{grid-template-columns:1fr auto;gap:20px}
+  .picks-head p{grid-row:2;grid-column:1/-1}
+  .reels-head p,.stage-head p{max-width:46ch}
   .reels-head h2{max-width:none}
-  .growth-head p{grid-column:1/-1}
+  .gets{grid-template-columns:1fr 1fr}
+  .wall{grid-template-columns:repeat(4,1fr);grid-template-rows:repeat(3,minmax(0,1fr))}
 }
 /* ---------- Celular ---------- */
 @media (max-width: 720px){
+  .screen{padding-block:clamp(40px,7svh,64px)}
   .nav ul{display:none;position:absolute;top:64px;left:var(--m);right:var(--m);flex-direction:column;gap:0;background:var(--ink-2);padding:8px 20px;border-radius:6px}
   .nav ul.open{display:flex}
   .nav ul a{display:block;padding:14px 0;color:var(--paper);font-size:var(--s-body)}
   .menu-btn{display:block}
   .hide-s{display:none}
-  .hero-body{display:flex;flex-direction:column}
+  .hero{padding:0}
+  .hero-body{display:flex;flex-direction:column;padding-top:clamp(12px,3svh,28px);gap:clamp(20px,4svh,40px)}
   .hero-body > div{display:contents}
   .hero h1{order:0}.hero .lead{order:1}.hero-stats{order:2}.hero .acts{order:3;margin-top:0}
-  .book h2{font-size:2.2rem}
-  .hero-body{padding-top:28px;gap:40px}
-  .hero .lead{margin-top:24px}
-  .hero-stats{grid-template-columns:1fr 1fr;gap:20px}
+  .hero .lead{margin-top:0}
+  .hero-stats{grid-template-columns:1fr 1fr;gap:16px}
   .hero-stats li:first-child{grid-column:1/-1}
-  .hero-foot{height:42vw}
+  .hero-foot{min-height:30vw}
   .giant{font-size:58vw;left:-4vw}
-  .stats h2{max-width:none}
-  .figure .big{font-size:40vw}
-  .ledger dd{min-width:4.6ch}
-  .specimens{grid-template-columns:1fr;margin-top:56px}
-  .spec{height:38svh;max-height:340px}
-  .spec .v{font-size:62vw}
-  .reels-head{grid-template-columns:1fr;gap:24px}
-  .picks-head{grid-template-columns:1fr;gap:20px}
-  .reel-row{grid-template-columns:none;grid-auto-flow:column;grid-auto-columns:84vw;overflow-x:auto;scroll-snap-type:x mandatory;margin-inline:calc(var(--m) * -1);padding:0 var(--m) 16px;scroll-padding-inline:var(--m)}
-  .spec-caps{grid-template-columns:1fr;gap:4px}
+
+  .stats{row-gap:14px}
+  .figure .big{font-size:min(30vw, 11.5svh)}
+  .ledger small{display:none}
+  .ledger dd{font-size:1.5rem}
+  .ledger div{padding:6px 0}
+  .ledger{grid-template-columns:1fr 1fr;column-gap:16px}
+  .ledger div{grid-template-columns:1fr;gap:4px}
+  .ledger dt{font-size:var(--s-small)}
+  .ledger dd{min-width:0}
+
+  .specimens{min-height:30svh}
+  .spec .v{font-size:min(23vw, 30svh)}
   .spec-caps p:last-child{padding-left:0}
-  .rlist button{grid-template-columns:1fr auto;gap:4px 12px}
+
+  .pairs{grid-template-columns:1fr;gap:clamp(14px,2.6svh,28px);margin-top:clamp(20px,4svh,40px)}
+  .pairs b{font-size:min(13vw, 8svh)}
+  .pairs p{margin-top:4px;line-height:1.4}
+
+  .rlist{display:grid;grid-auto-flow:column;grid-auto-columns:72vw;gap:8px;margin-inline:calc(var(--m) * -1);padding:0 var(--m) 8px;scroll-padding-inline:var(--m)}
+  .rlist button{grid-template-columns:1fr auto;gap:2px 12px;height:100%;background:var(--ink-2)}
+  .rlist button[aria-pressed="true"]{background:var(--wine)}
+  .rlist button[aria-pressed="true"] .rv{color:var(--paper)}
   .rlist .rd{grid-row:2;grid-column:1}
-  .rlist .rt{grid-column:1}
+  .rlist .rt{grid-column:1;font-size:var(--s-small)}
   .rlist .rv{grid-row:1/3;grid-column:2;align-self:center}
-  .pgrid{grid-template-columns:1fr 1fr}
-  .pairs{grid-template-columns:1fr;gap:56px}
-  .bleed{height:62svh}
-  .aud-cols{grid-template-columns:1fr;gap:64px}
+  .pgrid{grid-template-columns:1fr 1fr 1fr;gap:10px}
+  .panel .pv{font-size:min(14vw, 8svh);margin-top:8px}
+  .panel{padding:16px 18px}
+  .panel q{font-size:1.3rem}
+  .pgrid,.bar,.panel .foot{margin-top:12px}
+  .picker{gap:14px}
+  .pick-l h3{margin-bottom:10px}
+  .pgrid dd{font-size:1.125rem}
+
+  .nudge{display:none}
+  .reel-row{grid-auto-columns:80vw}
+
+  .bleed figcaption{bottom:20px}
+
+  .aud-cols{display:grid;grid-template-columns:none;grid-auto-flow:column;grid-auto-columns:82vw;gap:32px;margin-inline:calc(var(--m) * -1);padding:0 var(--m) 12px;scroll-padding-inline:var(--m)}
   .bars li{grid-template-columns:6.4em 1fr 3.4em;gap:10px}
-  .story{columns:1;text-align:left;font-size:1.25rem;line-height:1.3;hyphens:manual}
-  .stage-head{grid-template-columns:1fr;gap:20px}
-  .wall{grid-template-columns:1fr 1fr;gap:6px;padding:0 6px}
-  .cell .w{font-size:20vw}
-  .cell .w.sm{font-size:11vw}
-  .formats caption{display:block;width:100%}
-  .fits{font-size:1.75rem;line-height:1.15}
-  .fits li{margin-bottom:.45em}
-  .contact{min-height:auto;padding-block:96px 40px}
-  .mail{padding-top:96px}
-  .traj h3 span{padding-left:0}
-  .traj table,.traj tbody,.traj tr,.traj td{display:block;width:auto!important}
+
+  .story{columns:1;font-size:1.0625rem;line-height:1.42}
+
+  .st-a{height:auto;min-height:100svh}
+  .stage-head{grid-template-columns:1fr;gap:16px}
+  .wall{flex:none;grid-template-columns:none;grid-template-rows:repeat(2, min(54vw, 26.5svh));grid-auto-flow:column;grid-auto-columns:44vw;gap:6px;padding:0 6px 8px}
+  .cell .w{font-size:16vw}
+  .cell .w.sm{font-size:9vw}
+
+  .traj h3{font-size:2rem}
+  .traj h3 span{display:inline}
+  .traj table,.traj td{display:block;width:auto!important}
   .traj thead{display:none}
-  .traj tr{padding:14px 12px}
+  .traj tbody{display:grid;grid-auto-flow:column;grid-template-rows:repeat(3,auto);grid-auto-columns:72vw;gap:10px;overflow-x:auto;overscroll-behavior-x:contain;scroll-snap-type:x mandatory;margin-inline:calc(var(--m) * -1);padding:0 var(--m) 10px;scroll-padding-inline:var(--m)}
+  .traj tr{display:block;background:var(--paper-2);border-radius:6px;padding:16px;scroll-snap-align:start}
+  .traj tbody tr:nth-child(odd){background:var(--paper-2)}
   .traj td{padding:0;text-align:left!important}
-  .traj td:first-child{font-size:var(--s-small)}
-  .traj td:nth-child(3),.traj td:last-child{font-size:var(--s-small);color:var(--smoke)}
-  .deal-head{grid-template-columns:1fr;gap:20px}
-  .formats,.formats tbody,.formats tr,.formats td{display:block;width:auto!important}
+  .traj td:first-child{font-size:1.5rem;font-family:var(--sans);font-weight:300}
+  .traj td:nth-child(2){margin-top:6px}
+  .traj td:nth-child(3),.traj td:last-child{color:var(--smoke);margin-top:4px}
+
+  .book h2{font-size:1.9rem}
+  .book .desc{font-size:var(--s-body)}
+  .book dl div{padding:7px 0}
+  .book{row-gap:20px}
+  .fits{font-size:1.5rem;line-height:1.2}
+  .fits li{margin-bottom:.3em}
+
+  .formats,.formats tbody{display:block}
+  .formats caption{display:block;width:100%}
   .formats thead{display:none}
-  .formats tr{padding:16px 12px}
-  .formats td{padding:0}
-  .formats td:nth-child(2){margin-top:4px}
-  .formats td:last-child{margin-top:8px;font-size:var(--s-small)}
-  .gets{grid-template-columns:1fr;gap:36px}
+  .formats tbody{display:grid;grid-auto-flow:column;grid-auto-columns:74vw;gap:10px;overflow-x:auto;overscroll-behavior-x:contain;scroll-snap-type:x mandatory;margin-inline:calc(var(--m) * -1);padding:0 var(--m) 10px;scroll-padding-inline:var(--m)}
+  .formats tr{display:block;background:var(--paper-2);border-radius:6px;padding:16px;scroll-snap-align:start}
+  .formats td{display:block;width:auto!important;padding:0}
+  .formats td:nth-child(2){margin-top:6px}
+  .formats td:last-child{margin-top:10px}
+  .gets{grid-template-columns:1fr 1fr;gap:20px}
+  .gets p{line-height:1.4}
+
   .mail{font-size:7.4vw}
   .contact-foot{flex-direction:column;gap:8px}
   .endname{font-size:16.4vw}
@@ -385,7 +451,7 @@ footer .meta a:hover{color:var(--gold)}
 <script>document.documentElement.classList.add('js')</script>
 
 <!-- ============ HERO ============ -->
-<header class="hero dark" id="topo">
+<header class="hero dark screen" id="topo">
   <nav class="nav" aria-label="Principal">
     <a class="wordmark" href="#topo">Isabelle Alves</a>
     <button class="menu-btn" aria-expanded="false" aria-controls="menu">Menu</button>
@@ -419,7 +485,7 @@ footer .meta a:hover{color:var(--gold)}
 
 <main>
 <!-- ============ NÚMEROS ============ -->
-<section class="stats wrap" id="numeros" aria-labelledby="h-num">
+<section class="stats wrap screen" id="numeros" aria-labelledby="h-num">
   <h2 id="h-num" class="rv-in">Ninguém nota? 19 milhões notaram.</h2>
   <div class="figure">
     <p class="big num rv-in" aria-label="19 milhões">19<sup>mi</sup></p>
@@ -437,7 +503,7 @@ footer .meta a:hover{color:var(--gold)}
 </section>
 
 <!-- ============ CRESCIMENTO ============ -->
-<section class="growth" id="crescimento" aria-labelledby="h-gro">
+<section class="growth screen" id="crescimento" aria-labelledby="h-gro">
   <div class="growth-head wrap">
     <h2 id="h-gro" class="rv-in">Quase o dobro em um ano.</h2>
     <p class="rv-in" style="--i:1">Em dezembro de 2025 eram 78.226 seguidores. Doze meses depois, 152.921: alta de 95,5%, com saldo de 74.695 contas novas. E 64,8% das visualizações do ano vieram de quem ainda não seguia. O conteúdo viaja para fora da base e volta com gente nova.</p>
@@ -450,145 +516,162 @@ footer .meta a:hover{color:var(--gold)}
 </section>
 
 <!-- ============ REELS ============ -->
-<section class="reels dark wrap" id="reels" aria-labelledby="h-reels">
-  <div class="reels-head">
-    <h2 id="h-reels" class="rv-in">Os vídeos que viajaram.</h2>
-    <p class="rv-in" style="--i:1">Monólogos curtos, direto para a câmera. Escolha um dos oito maiores Reels do ano e veja o que ele fez.</p>
+<section class="reels dark" id="reels" aria-labelledby="h-reels">
+  <div class="screen wrap">
+    <div class="reels-head">
+      <h2 id="h-reels" class="rv-in">Os vídeos que viajaram.</h2>
+      <p class="rv-in" style="--i:1">Monólogos curtos, direto para a câmera. É assim que a Isabelle chega a quem ainda não a conhece.</p>
+    </div>
+    <div class="pairs">
+      <div class="rv-in"><b class="num">77,9%</b><p>das visualizações do ano vieram de Reels, o formato que apresenta a Isabelle para gente nova.</p></div>
+      <div class="rv-in" style="--i:1"><b class="num">83–93%</b><p>das visualizações dos oito maiores Reels vieram de quem ainda não seguia a conta.</p></div>
+      <div class="rv-in" style="--i:2"><b class="num">302</b><p>Reels e 820 Stories publicados em 12 meses. Um canal vivo, com constância de vídeo.</p></div>
+    </div>
   </div>
-  <div class="picker">
-    <ul class="rlist" id="rlist" aria-label="Maiores Reels dos últimos 12 meses"></ul>
-    <div class="panel" id="panel" aria-live="polite">
-      <q id="p-t">Sumir em silêncio quando não está bem</q>
-      <p class="when" id="p-d">Publicado em 30/05/2026</p>
-      <p class="pv num" id="p-v">1.398.001</p>
-      <p class="pvl">visualizações acumuladas até 18/12/2026</p>
-      <dl class="pgrid">
-        <div><dt>Novos seguidores</dt><dd class="num" id="p-f">18.046</dd></div>
-        <div><dt>Salvamentos</dt><dd class="num" id="p-s">21.621</dd></div>
-        <div><dt>Compartilhamentos</dt><dd class="num" id="p-sh">21.746</dd></div>
-        <div><dt>Reposts</dt><dd class="num" id="p-r">23.581</dd></div>
-        <div><dt>Comentários</dt><dd class="num" id="p-c">1.546</dd></div>
-        <div><dt>Tempo médio assistido</dt><dd class="num" id="p-w">20 s</dd></div>
-      </dl>
-      <div class="bar">
-        <p><b id="p-n">83,5%</b> das visualizações vieram de quem não seguia</p>
-        <div class="track"><div class="fill" id="p-nb" style="transform:scaleX(.835)"></div></div>
+  <div class="screen wrap">
+    <div class="picker">
+      <div class="pick-l">
+        <h3 class="rv-in">Os oito maiores do ano.</h3>
+        <ul class="rlist swipe" id="rlist" aria-label="Maiores Reels dos últimos 12 meses, escolha um"></ul>
       </div>
-      <div class="foot">
-        <a class="tlink" id="p-l" href="https://www.instagram.com/reel/DY-4qx0tI00/" target="_blank" rel="noopener">Assistir no Instagram</a>
-        <span class="note" id="p-x"></span>
+      <div class="panel" id="panel" aria-live="polite">
+        <q id="p-t">Sumir em silêncio quando não está bem</q>
+        <p class="pv num" id="p-v">1.398.001</p>
+        <p class="pvl">visualizações acumuladas até 18/12/2026, <span id="p-d">publicado em 30/05/2026</span></p>
+        <dl class="pgrid">
+          <div><dt>Novos seguidores</dt><dd class="num" id="p-f">18.046</dd></div>
+          <div><dt>Salvamentos</dt><dd class="num" id="p-s">21.621</dd></div>
+          <div><dt>Compartilhamentos</dt><dd class="num" id="p-sh">21.746</dd></div>
+          <div><dt>Reposts</dt><dd class="num" id="p-r">23.581</dd></div>
+          <div><dt>Comentários</dt><dd class="num" id="p-c">1.546</dd></div>
+          <div><dt>Tempo médio assistido</dt><dd class="num" id="p-w">20 s</dd></div>
+        </dl>
+        <div class="bar">
+          <p><b id="p-n">83,5%</b> das visualizações vieram de quem não seguia</p>
+          <div class="track"><div class="fill" id="p-nb" style="transform:scaleX(.835)"></div></div>
+        </div>
+        <div class="foot">
+          <a class="tlink" id="p-l" href="https://www.instagram.com/reel/DY-4qx0tI00/" target="_blank" rel="noopener">Assistir no Instagram</a>
+          <span class="note" id="p-x"></span>
+        </div>
       </div>
     </div>
   </div>
-  <div class="pairs">
-    <div class="rv-in"><b class="num">77,9%</b><p>das visualizações do ano vieram de Reels, o formato que apresenta a Isabelle para gente nova.</p></div>
-    <div class="rv-in" style="--i:1"><b class="num">83–93%</b><p>das visualizações dos oito maiores Reels vieram de quem ainda não seguia a conta.</p></div>
-    <div class="rv-in" style="--i:2"><b class="num">302</b><p>Reels e 820 Stories publicados em 12 meses. Um canal vivo, com constância de vídeo.</p></div>
-  </div>
-  <div class="picks" id="trabalhos">
+  <div class="screen wrap picks" id="trabalhos">
     <div class="picks-head">
       <h3 class="rv-in">A seleção da Isabelle.</h3>
       <p class="rv-in" style="--i:1">Os trabalhos que ela escolheu para mostrar quem é. Assista aqui mesmo.</p>
+      <div class="nudge">
+        <button type="button" data-scroll="rrow" data-dir="-1" aria-label="Reels anteriores">←</button>
+        <button type="button" data-scroll="rrow" data-dir="1" aria-label="Próximos Reels">→</button>
+      </div>
     </div>
-    <div class="reel-row" tabindex="0" aria-label="Reels escolhidos pela Isabelle, role para o lado" data-reels="DdCt2klJNlg DZc3m7FirVS Da_ZYO2J0aQ DK0b0LVNL2f DKVvE_3NDE8 DDzuO4EPAYV Db_snGkpG_c Df-_-YMtbtv"><noscript><a href="https://www.instagram.com/reel/DdCt2klJNlg/" target="_blank" rel="noopener">Assistir o Reel 1 no Instagram</a><a href="https://www.instagram.com/reel/DZc3m7FirVS/" target="_blank" rel="noopener">Assistir o Reel 2 no Instagram</a><a href="https://www.instagram.com/reel/Da_ZYO2J0aQ/" target="_blank" rel="noopener">Assistir o Reel 3 no Instagram</a><a href="https://www.instagram.com/reel/DK0b0LVNL2f/" target="_blank" rel="noopener">Assistir o Reel 4 no Instagram</a><a href="https://www.instagram.com/reel/DKVvE_3NDE8/" target="_blank" rel="noopener">Assistir o Reel 5 no Instagram</a><a href="https://www.instagram.com/reel/DDzuO4EPAYV/" target="_blank" rel="noopener">Assistir o Reel 6 no Instagram</a><a href="https://www.instagram.com/reel/Db_snGkpG_c/" target="_blank" rel="noopener">Assistir o Reel 7 no Instagram</a><a href="https://www.instagram.com/reel/Df-_-YMtbtv/" target="_blank" rel="noopener">Assistir o Reel 8 no Instagram</a></noscript></div>
+    <div class="reel-row swipe" id="rrow" tabindex="0" aria-label="Reels escolhidos pela Isabelle, role para o lado" data-reels="DdCt2klJNlg DZc3m7FirVS Da_ZYO2J0aQ DK0b0LVNL2f DKVvE_3NDE8 DDzuO4EPAYV Db_snGkpG_c Df-_-YMtbtv"><noscript><a href="https://www.instagram.com/reel/DdCt2klJNlg/" target="_blank" rel="noopener">Assistir o Reel 1 no Instagram</a><a href="https://www.instagram.com/reel/DZc3m7FirVS/" target="_blank" rel="noopener">Assistir o Reel 2 no Instagram</a><a href="https://www.instagram.com/reel/Da_ZYO2J0aQ/" target="_blank" rel="noopener">Assistir o Reel 3 no Instagram</a><a href="https://www.instagram.com/reel/DK0b0LVNL2f/" target="_blank" rel="noopener">Assistir o Reel 4 no Instagram</a><a href="https://www.instagram.com/reel/DKVvE_3NDE8/" target="_blank" rel="noopener">Assistir o Reel 5 no Instagram</a><a href="https://www.instagram.com/reel/DDzuO4EPAYV/" target="_blank" rel="noopener">Assistir o Reel 6 no Instagram</a><a href="https://www.instagram.com/reel/Db_snGkpG_c/" target="_blank" rel="noopener">Assistir o Reel 7 no Instagram</a><a href="https://www.instagram.com/reel/Df-_-YMtbtv/" target="_blank" rel="noopener">Assistir o Reel 8 no Instagram</a></noscript></div>
   </div>
 </section>
 
-<figure class="bleed" style="margin:0">
+<figure class="bleed screen">
   <img src="img/cena-quebra.jpg" width="1313" height="864" alt="Isabelle sentada no chão do palco, com as mãos na cabeça, em uma cena de choro sob luz quente" loading="lazy">
   <figcaption>Em cena. Antes da tela, foram nove anos de palco.</figcaption>
 </figure>
 
 <!-- ============ PÚBLICO ============ -->
-<section class="aud wrap" id="publico" aria-labelledby="h-aud">
-  <div class="aud-top">
-    <div>
-      <h2 id="h-aud" class="rv-in">Quem ouve a Isabelle.</h2>
-      <div class="women">
-        <b class="num rv-in" style="--i:1">79,4%</b>
-        <p class="rv-in" style="--i:2">das contas na divisão por gênero são de mulheres. Um público jovem adulto, brasileiro, que guarda, envia e reposta.</p>
+<section class="aud" id="publico" aria-labelledby="h-aud">
+  <div class="screen wrap">
+    <div class="aud-top">
+      <div>
+        <h2 id="h-aud" class="rv-in">Quem ouve a Isabelle.</h2>
+        <div class="women">
+          <b class="num rv-in" style="--i:1">79,4%</b>
+          <p class="rv-in" style="--i:2">das contas na divisão por gênero são de mulheres. Um público jovem adulto, brasileiro, que guarda, envia e reposta.</p>
+        </div>
+      </div>
+      <div class="chart">
+        <h3>Idade</h3>
+        <p class="sub">Participação de cada faixa entre os seguidores. 18 a 34 anos somam 64,9%.</p>
+        <ul class="bars" data-bars>
+          <li style="--i:0"><span>13 a 17</span><span class="t"><span class="f" style="display:block;width:38%"></span></span><span class="p num">12,8%</span></li>
+          <li class="hi" style="--i:1"><span>18 a 24</span><span class="t"><span class="f" style="display:block;width:92.6%"></span></span><span class="p num">31,2%</span></li>
+          <li class="hi" style="--i:2"><span>25 a 34</span><span class="t"><span class="f" style="display:block;width:100%"></span></span><span class="p num">33,7%</span></li>
+          <li style="--i:3"><span>35 a 44</span><span class="t"><span class="f" style="display:block;width:45.7%"></span></span><span class="p num">15,4%</span></li>
+          <li style="--i:4"><span>45 a 54</span><span class="t"><span class="f" style="display:block;width:15.1%"></span></span><span class="p num">5,1%</span></li>
+          <li style="--i:5"><span>55 a 64</span><span class="t"><span class="f" style="display:block;width:3.6%"></span></span><span class="p num">1,2%</span></li>
+          <li style="--i:6"><span>65 ou mais</span><span class="t"><span class="f" style="display:block;width:2.1%"></span></span><span class="p num">0,7%</span></li>
+        </ul>
       </div>
     </div>
-    <div class="chart">
-      <h3>Idade</h3>
-      <p class="sub">Participação de cada faixa entre os seguidores. 18 a 34 anos somam 64,9%.</p>
-      <ul class="bars" data-bars>
-        <li style="--i:0"><span>13 a 17</span><span class="t"><span class="f" style="display:block;width:38%"></span></span><span class="p num">12,8%</span></li>
-        <li class="hi" style="--i:1"><span>18 a 24</span><span class="t"><span class="f" style="display:block;width:92.6%"></span></span><span class="p num">31,2%</span></li>
-        <li class="hi" style="--i:2"><span>25 a 34</span><span class="t"><span class="f" style="display:block;width:100%"></span></span><span class="p num">33,7%</span></li>
-        <li style="--i:3"><span>35 a 44</span><span class="t"><span class="f" style="display:block;width:45.7%"></span></span><span class="p num">15,4%</span></li>
-        <li style="--i:4"><span>45 a 54</span><span class="t"><span class="f" style="display:block;width:15.1%"></span></span><span class="p num">5,1%</span></li>
-        <li style="--i:5"><span>55 a 64</span><span class="t"><span class="f" style="display:block;width:3.6%"></span></span><span class="p num">1,2%</span></li>
-        <li style="--i:6"><span>65 ou mais</span><span class="t"><span class="f" style="display:block;width:2.1%"></span></span><span class="p num">0,7%</span></li>
-      </ul>
-    </div>
   </div>
-  <div class="aud-cols">
-    <div class="col rv-in">
-      <h3 class="peak num">95,5% Brasil</h3>
-      <p class="sub">dos seguidores estão no Brasil, e 99,5% falam português. O resto vem de países lusófonos.</p>
-      <ul class="rank">
-        <li><span>Portugal</span><span>1,6%</span></li>
-        <li><span>Angola</span><span>0,9%</span></li>
-        <li><span>Moçambique</span><span>0,5%</span></li>
-        <li><span>Estados Unidos</span><span>0,3%</span></li>
-      </ul>
+  <div class="screen wrap">
+    <div class="aud-cols swipe" tabindex="0" aria-label="Onde está e quando está ativo o público">
+      <div class="col rv-in">
+        <h3 class="peak num">95,5% Brasil</h3>
+        <p class="sub">dos seguidores estão no Brasil, e 99,5% falam português. O resto vem de países lusófonos.</p>
+        <ul class="rank">
+          <li><span>Portugal</span><span>1,6%</span></li>
+          <li><span>Angola</span><span>0,9%</span></li>
+          <li><span>Moçambique</span><span>0,5%</span></li>
+          <li><span>Estados Unidos</span><span>0,3%</span></li>
+        </ul>
+      </div>
+      <div class="col rv-in" style="--i:1">
+        <h3 class="peak">SP e Rio na frente</h3>
+        <p class="sub">Público nacional, espalhado por capitais. Seguidores por cidade:</p>
+        <ul class="rank">
+          <li><span>São Paulo</span><span>8.359</span></li>
+          <li><span>Rio de Janeiro</span><span>4.676</span></li>
+          <li><span>Fortaleza</span><span>2.097</span></li>
+          <li><span>Manaus</span><span>1.897</span></li>
+          <li><span>Salvador</span><span>1.838</span></li>
+          <li><span>Belo Horizonte</span><span>1.812</span></li>
+          <li><span>Curitiba</span><span>1.422</span></li>
+        </ul>
+      </div>
+      <div class="col rv-in" style="--i:2">
+        <h3 class="peak">18h às 21h</h3>
+        <p class="sub">é o pico, todos os dias. Média de seguidores ativos por faixa de horário:</p>
+        <ul class="bars" data-bars>
+          <li style="--i:0"><span>9h às 12h</span><span class="t"><span class="f" style="display:block;width:80.2%"></span></span><span class="p num">49 mil</span></li>
+          <li style="--i:1"><span>12h às 15h</span><span class="t"><span class="f" style="display:block;width:93.5%"></span></span><span class="p num">57 mil</span></li>
+          <li style="--i:2"><span>15h às 18h</span><span class="t"><span class="f" style="display:block;width:91.9%"></span></span><span class="p num">56 mil</span></li>
+          <li class="hi" style="--i:3"><span>18h às 21h</span><span class="t"><span class="f" style="display:block;width:100%"></span></span><span class="p num">61 mil</span></li>
+          <li style="--i:4"><span>21h às 24h</span><span class="t"><span class="f" style="display:block;width:89.7%"></span></span><span class="p num">55 mil</span></li>
+        </ul>
+      </div>
     </div>
-    <div class="col rv-in" style="--i:1">
-      <h3 class="peak">SP e Rio na frente</h3>
-      <p class="sub">Público nacional, espalhado por capitais. Seguidores por cidade:</p>
-      <ul class="rank">
-        <li><span>São Paulo</span><span>8.359</span></li>
-        <li><span>Rio de Janeiro</span><span>4.676</span></li>
-        <li><span>Fortaleza</span><span>2.097</span></li>
-        <li><span>Manaus</span><span>1.897</span></li>
-        <li><span>Salvador</span><span>1.838</span></li>
-        <li><span>Belo Horizonte</span><span>1.812</span></li>
-        <li><span>Curitiba</span><span>1.422</span></li>
-      </ul>
-    </div>
-    <div class="col rv-in" style="--i:2">
-      <h3 class="peak">18h às 21h</h3>
-      <p class="sub">é o pico, todos os dias. Média de seguidores ativos por faixa de horário:</p>
-      <ul class="bars" data-bars>
-        <li style="--i:0"><span>9h às 12h</span><span class="t"><span class="f" style="display:block;width:80.2%"></span></span><span class="p num">49 mil</span></li>
-        <li style="--i:1"><span>12h às 15h</span><span class="t"><span class="f" style="display:block;width:93.5%"></span></span><span class="p num">57 mil</span></li>
-        <li style="--i:2"><span>15h às 18h</span><span class="t"><span class="f" style="display:block;width:91.9%"></span></span><span class="p num">56 mil</span></li>
-        <li class="hi" style="--i:3"><span>18h às 21h</span><span class="t"><span class="f" style="display:block;width:100%"></span></span><span class="p num">61 mil</span></li>
-        <li style="--i:4"><span>21h às 24h</span><span class="t"><span class="f" style="display:block;width:89.7%"></span></span><span class="p num">55 mil</span></li>
-      </ul>
-    </div>
+    <p class="source">Dados demográficos agregados e estimados pelo Instagram, coletados em 18/12/2026.</p>
   </div>
-  <p class="source">Dados demográficos agregados e estimados pelo Instagram, coletados em 18/12/2026.</p>
 </section>
 
 <!-- ============ SOBRE ============ -->
-<section class="about wrap" id="sobre" aria-labelledby="h-sobre">
+<section class="about wrap screen" id="sobre" aria-labelledby="h-sobre">
   <h2 id="h-sobre" class="rv-in">Quem é a Isabelle.</h2>
   <p class="story rv-in" style="--i:1"><strong>Isabelle Alves</strong> escreve sobre o que muita gente sente e não consegue dizer. É <span class="hl w">poeta e atriz</span>, carioca, com <span class="hl i">nove anos de palco</span>: de Mary Poppins e O Pequeno Príncipe à Sharpay de High School Musical, passando pelas cerimônias da Copa América de 2019 no Maracanã e no Morumbi. Levou essa presença para a tela. Na @poetisabelle_, faz monólogos curtos sobre amor, confiança, cansaço, solidão e as versões que a gente esconde para continuar. Em 2026 lançou o livro de estreia, <span class="hl g">Ninguém Nota Quando Eu Quebro</span>, pela O Quarto dos Livros, com noite de autógrafos na <span class="hl n">Livraria da Travessa de Ipanema</span> e passagem pela Feira do Livro do Pacaembu. Ela não indica o livro de outra pessoa: é autora e intérprete da própria obra, e quem assiste usa as palavras dela para falar de si. <a class="hl w" href="#contato">Vamos criar algo com palavra?</a></p>
+  <p class="sig rv-in" style="--i:2">com carinho, Belle</p>
 </section>
 
 <!-- ============ PALCO ============ -->
 <section class="stage" id="palco" aria-labelledby="h-palco">
-  <div class="stage-head wrap">
-    <h2 id="h-palco" class="rv-in">Da tela para o palco.</h2>
-    <p class="rv-in" style="--i:1">A interpretação é parte do produto. Isabelle grava monólogo, encena curta, lê em evento, assina livros e sobe ao palco. Teatro musical, estádio, livraria e sarau.</p>
+  <div class="screen st-a">
+    <div class="stage-head wrap">
+      <h2 id="h-palco" class="rv-in">Da tela para o palco.</h2>
+      <p class="rv-in" style="--i:1">A interpretação é parte do produto. Isabelle grava monólogo, encena curta, lê em evento, assina livros e sobe ao palco. Teatro musical, estádio, livraria e sarau.</p>
+    </div>
+    <div class="wall swipe" tabindex="0" aria-label="Fotos e marcos do palco">
+      <figure class="cell ph rv-in"><img src="img/hsm-sharpay-microfone.jpg" width="1292" height="1545" alt="Isabelle de vestido rosa e microfone na mão, como Sharpay, no palco de High School Musical" loading="lazy"><figcaption>Sharpay, High School Musical, 2026</figcaption></figure>
+      <figure class="cell t-wine rv-in" style="--i:1"><span class="w num">9</span><figcaption>anos de teatro</figcaption></figure>
+      <figure class="cell ph rv-in" style="--i:2"><img src="img/pequeno-principe-rosa.jpg" width="1320" height="1415" alt="Cartaz com Isabelle criança, de chapéu de flor vermelha, no papel de Rosa em O Pequeno Príncipe" loading="lazy"><figcaption>Rosa, O Pequeno Príncipe</figcaption></figure>
+      <figure class="cell ph rv-in" style="--i:3"><img src="img/cena-luta.jpg" width="1042" height="1498" alt="Isabelle em cena dramática, empurrando um ator de capuz preto" loading="lazy"><figcaption>Em cena</figcaption></figure>
+      <figure class="cell ph rv-in" style="--i:1"><img src="img/copa-2019-b.jpg" width="1600" height="938" alt="Elenco infantil em figurinos azuis e brancos no gramado da cerimônia da Copa América 2019" loading="lazy"><figcaption>Cerimônia da Copa América, 2019</figcaption></figure>
+      <figure class="cell ph rv-in" style="--i:2"><img src="img/feiurinha-rapunzel.jpg" width="1231" height="1521" alt="Isabelle de trança longa e vestido claro em cena de espetáculo de contos de fada" loading="lazy"><figcaption>Em cena, 2025</figcaption></figure>
+      <figure class="cell t-ink rv-in"><span class="w yr num">2019</span><figcaption>Copa América, Maracanã e Morumbi</figcaption></figure>
+      <figure class="cell ph rv-in"><img src="img/mary-poppins-2017.jpg" width="1174" height="1600" alt="Elenco de Mary Poppins posando no palco com luz azul" loading="lazy"><figcaption>Mary Poppins, 2017</figcaption></figure>
+      <figure class="cell t-gold rv-in" style="--i:3"><span class="w num">6</span><figcaption>espetáculos desde 2017</figcaption></figure>
+      <figure class="cell ph rv-in" style="--i:1"><img src="img/cena-vestido-lilas.jpg" width="1074" height="1600" alt="Isabelle de vestido lilás com laço vermelho, cantando em cena ao lado de outro ator" loading="lazy"><figcaption>Em cena</figcaption></figure>
+      <figure class="cell ph rv-in" style="--i:3"><img src="img/hsm-sharpay-g.jpg" width="1236" height="1600" alt="Isabelle de óculos escuros brancos e roupa rosa como Sharpay, em frente ao estandarte vermelho do East High" loading="lazy"><figcaption>High School Musical, 2026</figcaption></figure>
+      <figure class="cell t-night rv-in" style="--i:2"><span class="w sm">RJ · SP</span><figcaption>palcos no Rio e em São Paulo</figcaption></figure>
+    </div>
   </div>
-  <div class="wall">
-    <figure class="cell ph rv-in"><img src="img/hsm-sharpay-microfone.jpg" width="1292" height="1545" alt="Isabelle de vestido rosa e microfone na mão, como Sharpay, no palco de High School Musical" loading="lazy"><figcaption>Sharpay, High School Musical, 2026</figcaption></figure>
-    <figure class="cell t-wine rv-in" style="--i:1"><span class="w num">9</span><figcaption>anos de teatro</figcaption></figure>
-    <figure class="cell ph rv-in" style="--i:2"><img src="img/pequeno-principe-rosa.jpg" width="1320" height="1415" alt="Cartaz com Isabelle criança, de chapéu de flor vermelha, no papel de Rosa em O Pequeno Príncipe" loading="lazy"><figcaption>Rosa, O Pequeno Príncipe</figcaption></figure>
-    <figure class="cell ph rv-in" style="--i:3"><img src="img/cena-luta.jpg" width="1042" height="1498" alt="Isabelle em cena dramática, empurrando um ator de capuz preto" loading="lazy"><figcaption>Em cena</figcaption></figure>
-    <figure class="cell t-ink rv-in"><span class="w num">2019</span><figcaption>Copa América, Maracanã e Morumbi</figcaption></figure>
-    <figure class="cell ph rv-in" style="--i:1"><img src="img/copa-2019-b.jpg" width="1600" height="938" alt="Elenco infantil em figurinos azuis e brancos no gramado da cerimônia da Copa América 2019" loading="lazy"><figcaption>Cerimônia da Copa América, 2019</figcaption></figure>
-    <figure class="cell ph rv-in" style="--i:2"><img src="img/feiurinha-rapunzel.jpg" width="1231" height="1521" alt="Isabelle de trança longa e vestido claro em cena de espetáculo de contos de fada" loading="lazy"><figcaption>Em cena, 2025</figcaption></figure>
-    <figure class="cell t-gold rv-in" style="--i:3"><span class="w num">6</span><figcaption>espetáculos desde 2017</figcaption></figure>
-    <figure class="cell ph rv-in"><img src="img/mary-poppins-2017.jpg" width="1174" height="1600" alt="Elenco de Mary Poppins posando no palco com luz azul" loading="lazy"><figcaption>Mary Poppins, 2017</figcaption></figure>
-    <figure class="cell ph rv-in" style="--i:1"><img src="img/cena-vestido-lilas.jpg" width="1074" height="1600" alt="Isabelle de vestido lilás com laço vermelho, cantando em cena ao lado de outro ator" loading="lazy"><figcaption>Em cena</figcaption></figure>
-    <figure class="cell t-night rv-in" style="--i:2"><span class="w sm">RJ · SP</span><figcaption>palcos no Rio e em São Paulo</figcaption></figure>
-    <figure class="cell ph rv-in" style="--i:3"><img src="img/hsm-sharpay-g.jpg" width="1236" height="1600" alt="Isabelle de óculos escuros brancos e roupa rosa como Sharpay, em frente ao estandarte vermelho do East High" loading="lazy"><figcaption>High School Musical, 2026</figcaption></figure>
-  </div>
-  <div class="traj wrap">
+  <div class="screen wrap traj">
     <h3 class="rv-in">Palco e livro, <span>ano a ano.</span></h3>
     <table>
       <thead><tr><th scope="col">Ano</th><th scope="col">Projeto</th><th scope="col">Onde</th><th scope="col">Papel ou marco</th></tr></thead>
@@ -612,7 +695,7 @@ footer .meta a:hover{color:var(--gold)}
 </section>
 
 <!-- ============ LIVRO ============ -->
-<section class="book dark wrap" id="livro" aria-labelledby="h-livro">
+<section class="book dark wrap screen" id="livro" aria-labelledby="h-livro">
   <div>
     <h2 id="h-livro" class="rv-in">Ninguém Nota Quando Eu Quebro.</h2>
     <p class="by rv-in" style="--i:1">Livro de estreia de Isabelle Alves, 2026.</p>
@@ -633,49 +716,51 @@ footer .meta a:hover{color:var(--gold)}
 </section>
 
 <!-- ============ PARCERIAS ============ -->
-<section class="deal wrap" id="parcerias" aria-labelledby="h-deal">
-  <div class="deal-head">
-    <h2 id="h-deal" class="rv-in">Sua marca dentro do poema.</h2>
-    <p class="rv-in" style="--i:1">A marca não interrompe o vídeo: entra no ritual, na leitura ou na cena. Isabelle escolhe parceiros que conversam com palavra, pausa e cuidado.</p>
+<section class="deal" id="parcerias" aria-labelledby="h-deal">
+  <div class="screen wrap deal-a">
+    <div class="deal-l">
+      <h2 id="h-deal" class="rv-in">Sua marca dentro do poema.</h2>
+      <p class="rv-in" style="--i:1">A marca não interrompe o vídeo: entra no ritual, na leitura ou na cena. Isabelle escolhe parceiros que conversam com palavra, pausa e cuidado.</p>
+      <p class="fits-note">Fora do escopo: dieta e emagrecimento, promessa estética rápida, apostas, crédito fácil e qualquer roteiro que use insegurança ou tristeza como gatilho de venda.</p>
+    </div>
+    <ul class="fits" aria-label="Categorias que combinam">
+      <li class="rv-in">Editoras, livrarias e feiras</li>
+      <li class="rv-in" style="--i:1">Apps de leitura e audiolivros</li>
+      <li class="rv-in" style="--i:2">Papelaria de ritual</li>
+      <li class="rv-in" style="--i:3">Autocuidado com linguagem de pausa</li>
+      <li class="rv-in" style="--i:4">Teatro, cultura e eventos</li>
+      <li class="rv-in" style="--i:5">Cursos de escrita, leitura e voz</li>
+      <li class="rv-in" style="--i:6">Moda e beleza com estética autoral</li>
+    </ul>
   </div>
-  <ul class="fits" aria-label="Categorias que combinam">
-    <li class="rv-in">Editoras, livrarias e feiras</li>
-    <li class="rv-in" style="--i:1">Apps de leitura e audiolivros</li>
-    <li class="rv-in" style="--i:2">Papelaria de ritual</li>
-    <li class="rv-in" style="--i:3">Autocuidado com linguagem de pausa</li>
-    <li class="rv-in" style="--i:4">Teatro, cultura e eventos</li>
-    <li class="rv-in" style="--i:5">Cursos de escrita, leitura e voz</li>
-    <li class="rv-in" style="--i:6">Moda e beleza com estética autoral</li>
-  </ul>
-  <p class="fits-note">Fora do escopo: dieta e emagrecimento, promessa estética rápida, apostas, crédito fácil e qualquer roteiro que use insegurança ou tristeza como gatilho de venda.</p>
-
-  <table class="formats">
-    <caption>Formatos de entrega</caption>
-    <thead><tr><th scope="col">Formato</th><th scope="col">Como é</th><th scope="col">Bom para</th></tr></thead>
-    <tbody>
-      <tr><td>Reel autoral</td><td>Monólogo poético direto para a câmera, com a marca dentro do ritual ou da cena e chamada clara no fim.</td><td>Descoberta e alcance</td></tr>
-      <tr><td>Curta encenado</td><td>Cena curta com metáfora visual, direção e atuação.</td><td>Narrativa de marca</td></tr>
-      <tr><td>Leitura e ritual de escrita</td><td>Ler um trecho, escrever num caderno, montar um momento de pausa.</td><td>Livrarias, papelaria, autocuidado</td></tr>
-      <tr><td>Stories</td><td>Bastidores, caixinha de perguntas, enquete, link e convite.</td><td>Lançamentos e venda</td></tr>
-      <tr><td>Carrossel escrito</td><td>Frases e reflexões em slides, feitas para salvar e enviar.</td><td>Campanhas e datas</td></tr>
-      <tr><td>Live de leitura</td><td>Poemas, processo criativo e perguntas da audiência.</td><td>Lançamentos e eventos</td></tr>
-      <tr><td>Presença em evento</td><td>Leitura no palco, autógrafos, mediação e mesas.</td><td>Festivais, feiras, livrarias</td></tr>
-      <tr><td>Série de conteúdo</td><td>Sequência de Reels ou Stories em torno de um tema.</td><td>Campanhas longas</td></tr>
-    </tbody>
-  </table>
-
-  <div class="gets">
-    <div class="rv-in"><b>Voz autoral</b><p>Texto escrito e interpretado por ela, não um roteiro genérico lido para a câmera.</p></div>
-    <div class="rv-in" style="--i:1"><b>Público definido</b><p>Mulheres de 18 a 34 anos, brasileiras, ativas das 18h às 21h.</p></div>
-    <div class="rv-in" style="--i:2"><b>Conteúdo que circula</b><p>Histórico de ser guardado, enviado e repostado: 763 mil ações assim em 12 meses.</p></div>
-    <div class="rv-in" style="--i:3"><b>Tela e palco</b><p>Descoberta em Reel, relação em Stories e presença ao vivo em evento.</p></div>
+  <div class="screen wrap deal-b">
+    <table class="formats">
+      <caption>Formatos de entrega</caption>
+      <thead><tr><th scope="col">Formato</th><th scope="col">Como é</th><th scope="col">Bom para</th></tr></thead>
+      <tbody>
+        <tr><td>Reel autoral</td><td>Monólogo poético direto para a câmera, com a marca dentro do ritual ou da cena e chamada clara no fim.</td><td>Descoberta e alcance</td></tr>
+        <tr><td>Curta encenado</td><td>Cena curta com metáfora visual, direção e atuação.</td><td>Narrativa de marca</td></tr>
+        <tr><td>Leitura e ritual de escrita</td><td>Ler um trecho, escrever num caderno, montar um momento de pausa.</td><td>Livrarias, papelaria, autocuidado</td></tr>
+        <tr><td>Stories</td><td>Bastidores, caixinha de perguntas, enquete, link e convite.</td><td>Lançamentos e venda</td></tr>
+        <tr><td>Carrossel escrito</td><td>Frases e reflexões em slides, feitas para salvar e enviar.</td><td>Campanhas e datas</td></tr>
+        <tr><td>Live de leitura</td><td>Poemas, processo criativo e perguntas da audiência.</td><td>Lançamentos e eventos</td></tr>
+        <tr><td>Presença em evento</td><td>Leitura no palco, autógrafos, mediação e mesas.</td><td>Festivais, feiras, livrarias</td></tr>
+        <tr><td>Série de conteúdo</td><td>Sequência de Reels ou Stories em torno de um tema.</td><td>Campanhas longas</td></tr>
+      </tbody>
+    </table>
+    <div class="gets">
+      <div class="rv-in"><b>Voz autoral</b><p>Texto escrito e interpretado por ela, não um roteiro genérico lido para a câmera.</p></div>
+      <div class="rv-in" style="--i:1"><b>Público definido</b><p>Mulheres de 18 a 34 anos, brasileiras, ativas das 18h às 21h.</p></div>
+      <div class="rv-in" style="--i:2"><b>Conteúdo que circula</b><p>Histórico de ser guardado, enviado e repostado: 763 mil ações assim em 12 meses.</p></div>
+      <div class="rv-in" style="--i:3"><b>Tela e palco</b><p>Descoberta em Reel, relação em Stories e presença ao vivo em evento.</p></div>
+    </div>
   </div>
 </section>
 </main>
 
 <!-- ============ CONTATO + RODAPÉ ============ -->
 <div class="dark">
-  <section class="contact wrap" id="contato" aria-labelledby="h-contato">
+  <section class="contact wrap screen" id="contato" aria-labelledby="h-contato">
     <h2 id="h-contato">Parcerias, eventos, imprensa e convites.</h2>
     <p class="say">Conte a marca, a categoria, o formato que imagina, o prazo e o orçamento. Valores e direitos de uso sob consulta.</p>
     <a class="mail" id="mail" href="mailto:parcerias.bellepoetisa@gmail.com?subject=Proposta%20de%20parceria%20para%20Isabelle%20Alves&amp;body=Ol%C3%A1%2C%20Isabelle!%0A%0AMarca%3A%20%0ACategoria%3A%20%0AFormato%20desejado%3A%20%0APrazo%3A%20%0AOr%C3%A7amento%3A%20%0A"><span>parcerias.bellepoetisa@</span><span>gmail.com</span></a>

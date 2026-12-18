@@ -27,7 +27,7 @@
   function show(i){
     const r = reels[i];
     list.querySelectorAll('button').forEach((b,j) => b.setAttribute('aria-pressed', j===i));
-    $('p-t').textContent = r.t; $('p-d').textContent = 'Publicado em ' + r.d;
+    $('p-t').textContent = r.t; $('p-d').textContent = 'publicado em ' + r.d;
     $('p-v').textContent = fmt(r.v); $('p-f').textContent = fmt(r.f); $('p-s').textContent = fmt(r.s);
     $('p-sh').textContent = fmt(r.sh); $('p-r').textContent = fmt(r.r); $('p-c').textContent = fmt(r.c);
     $('p-w').textContent = r.w + ' s';
@@ -49,6 +49,13 @@
     f.setAttribute('sandbox', 'allow-scripts allow-same-origin allow-popups allow-popups-to-escape-sandbox');
     row.appendChild(f);
   });
+
+  // setas das faixas que deslizam para o lado
+  const still = matchMedia('(prefers-reduced-motion: reduce)');
+  document.querySelectorAll('[data-scroll]').forEach(btn => btn.addEventListener('click', () => {
+    const el = $(btn.dataset.scroll);
+    el.scrollBy({left: btn.dataset.dir * el.clientWidth * 0.8, behavior: still.matches ? 'auto' : 'smooth'});
+  }));
 
   // menu no celular
   const mb = document.querySelector('.menu-btn'), menu = $('menu');
