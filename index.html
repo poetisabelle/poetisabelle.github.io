@@ -461,12 +461,16 @@ footer .meta a:hover{color:var(--gold)}
   *{transition-duration:.01ms!important}
 }
 </style>
+<link rel="stylesheet" href="editorial.css">
+<link rel="stylesheet" href="capitulos.css">
 </head>
 <body>
+<a class="jump" href="#contato">Ir direto para contato</a>
 <script>document.documentElement.classList.add('js')</script>
 
 <!-- ============ HERO ============ -->
 <header class="hero dark screen" id="topo">
+  <img class="portrait" src="img/retrato-compartilhar.jpg" width="900" height="700" fetchpriority="high" alt="Retrato de Isabelle Alves à luz dourada">
   <nav class="nav" aria-label="Principal">
     <a class="wordmark" href="#topo">Isabelle Alves</a>
     <button class="menu-btn" aria-expanded="false" aria-controls="menu">Menu</button>
@@ -481,10 +485,11 @@ footer .meta a:hover{color:var(--gold)}
   </nav>
   <div class="hero-body">
     <div>
-      <h1 class="rv-in">Poesia sobre o que ninguém vê.</h1>
-      <p class="lead rv-in" style="--i:1">Isabelle Alves é poeta, atriz e autora do livro Ninguém Nota Quando Eu Quebro.</p>
+      <p class="folio">Poesia falada <span>✦</span> Mídia kit</p>
+        <h1 class="rv-in">Poesia sobre<br>o que <em>ninguém vê.</em></h1>
+      <p class="lead rv-in" style="--i:1">Isabelle Alves é poeta, atriz e autora do livro <cite>Ninguém Nota Quando Eu Quebro.</cite></p>
       <div class="acts rv-in" style="--i:2">
-        <a class="btn" href="#contato">Propor uma parceria</a>
+        <a class="btn" href="#contato">Propor uma parceria <span aria-hidden="true">↗</span></a>
         <a class="tlink hide-s" href="#numeros">Ver os números</a>
       </div>
     </div>
@@ -494,14 +499,14 @@ footer .meta a:hover{color:var(--gold)}
       <li class="rv-in" style="--i:4"><b class="num">3 mi</b><span>contas alcançadas em 12 meses</span></li>
     </ul>
   </div>
-  <div class="hero-foot" aria-hidden="true"></div>
-  <p class="giant" aria-hidden="true">Isabelle</p>
+  
+  
 </header>
 
 <main>
 <!-- ============ NÚMEROS ============ -->
 <section class="stats wrap screen" id="numeros" aria-labelledby="h-num">
-  <h2 id="h-num" class="rv-in">Ninguém nota? 19 milhões notaram.</h2>
+  <h2 id="h-num" class="rv-in">Ninguém nota? <em>19 milhões de visualizações.</em></h2>
   <div class="figure">
     <p class="big num rv-in" aria-label="19 milhões">19<sup>mi</sup></p>
     <p class="rv-in" style="--i:1">19.039.685 visualizações do conteúdo da @poetisabelle_ no Instagram e no Facebook, somadas em 365 dias, de 18/12/2025 a 17/12/2026.</p>
@@ -575,7 +580,7 @@ footer .meta a:hover{color:var(--gold)}
   <div class="screen wrap picks" id="trabalhos">
     <div class="picks-head">
       <h3 class="rv-in">A seleção da Isabelle.</h3>
-      <p class="rv-in" style="--i:1">Os trabalhos que ela escolheu para mostrar quem é. Assista aqui mesmo.</p>
+      <p class="rv-in" style="--i:1">Escolha um vídeo para carregar o player do Instagram.</p>
       <div class="nudge">
         <button type="button" data-scroll="rrow" data-dir="-1" aria-label="Reels anteriores">←</button>
         <button type="button" data-scroll="rrow" data-dir="1" aria-label="Próximos Reels">→</button>
@@ -668,8 +673,8 @@ footer .meta a:hover{color:var(--gold)}
 <section class="stage" id="palco" aria-labelledby="h-palco">
   <div class="screen st-a">
     <div class="stage-head wrap">
-      <h2 id="h-palco" class="rv-in">Da tela para o palco.</h2>
-      <p class="rv-in" style="--i:1">A interpretação é parte do produto. Isabelle grava monólogo, encena curta, lê em evento, assina livros e sobe ao palco. Teatro musical, estádio, livraria e sarau.</p>
+      <h2 id="h-palco" class="rv-in">Da tela <em>para o palco.</em></h2>
+      <p class="rv-in" style="--i:1">Isabelle grava monólogo, encena curta, lê em evento, assina livros e sobe ao palco. Teatro musical, estádio, livraria e sarau.</p>
     </div>
     <div class="wall swipe" tabindex="0" aria-label="Fotos e marcos do palco">
       <figure class="cell ph rv-in"><img src="img/hsm-sharpay-microfone.jpg" width="1292" height="1545" alt="Isabelle de vestido rosa e microfone na mão, como Sharpay, no palco de High School Musical" loading="lazy"><figcaption>Sharpay, High School Musical, 2026</figcaption></figure>
@@ -712,7 +717,10 @@ footer .meta a:hover{color:var(--gold)}
 <!-- ============ LIVRO ============ -->
 <section class="book dark wrap screen" id="livro" aria-labelledby="h-livro">
   <div>
-    <h2 id="h-livro" class="rv-in">Ninguém Nota Quando Eu Quebro.</h2>
+    <div class="verse">
+      <div class="constellation" aria-hidden="true"><i></i><i></i><i></i><b>✦</b></div>
+      <h2 id="h-livro" class="rv-in">Ninguém Nota<br><em>Quando Eu</em><br>Quebro.</h2>
+    </div>
     <p class="by rv-in" style="--i:1">Livro de estreia de Isabelle Alves, 2026.</p>
   </div>
   <div>
@@ -734,7 +742,7 @@ footer .meta a:hover{color:var(--gold)}
 <section class="deal" id="parcerias" aria-labelledby="h-deal">
   <div class="screen wrap deal-a">
     <div class="deal-l">
-      <h2 id="h-deal" class="rv-in">Sua marca dentro do poema.</h2>
+      <h2 id="h-deal" class="rv-in">Sua marca <em>dentro do poema.</em></h2>
       <p class="rv-in" style="--i:1">A marca não interrompe o vídeo: entra no ritual, na leitura ou na cena. Isabelle escolhe parceiros que conversam com palavra, pausa e cuidado.</p>
       <p class="fits-note">Fora do escopo: dieta e emagrecimento, promessa estética rápida, apostas, crédito fácil e qualquer roteiro que use insegurança ou tristeza como gatilho de venda.</p>
     </div>
@@ -781,7 +789,7 @@ footer .meta a:hover{color:var(--gold)}
     <a class="mail" id="mail" href="mailto:parcerias.bellepoetisa@gmail.com?subject=Proposta%20de%20parceria%20para%20Isabelle%20Alves&amp;body=Ol%C3%A1%2C%20Isabelle!%0A%0AMarca%3A%20%0ACategoria%3A%20%0AFormato%20desejado%3A%20%0APrazo%3A%20%0AOr%C3%A7amento%3A%20%0A"><span>parcerias.bellepoetisa@</span><span>gmail.com</span></a>
     <div class="acts">
       <a class="btn gold" href="mailto:parcerias.bellepoetisa@gmail.com?subject=Proposta%20de%20parceria%20para%20Isabelle%20Alves&amp;body=Ol%C3%A1%2C%20Isabelle!%0A%0AMarca%3A%20%0ACategoria%3A%20%0AFormato%20desejado%3A%20%0APrazo%3A%20%0AOr%C3%A7amento%3A%20%0A">Escrever um e-mail</a>
-      <button class="tlink" id="copy" type="button" style="background:none;border:0;color:inherit;font:inherit;cursor:pointer;min-height:44px;padding:0">Copiar o endereço</button>
+      <button class="tlink" id="copy" aria-live="polite" type="button" style="background:none;border:0;color:inherit;font:inherit;cursor:pointer;min-height:44px;padding:0">Copiar o endereço</button>
     </div>
     <div class="contact-foot">
       <span>Rio de Janeiro, Brasil</span>
@@ -800,6 +808,17 @@ footer .meta a:hover{color:var(--gold)}
   </footer>
 </div>
 
+<button class="chapters" aria-haspopup="dialog" aria-controls="index" hidden><span aria-hidden="true">☰</span> Índice</button>
+<dialog id="index" aria-labelledby="index-title">
+ <div class="tools"><h2 id="index-title">Neste mídia kit</h2><button data-close aria-label="Fechar índice">×</button></div>
+ <nav aria-label="Capítulos"></nav>
+</dialog>
+<dialog id="photos" aria-label="Arquivo de palco">
+ <div class="tools"><span id="counter"></span><button data-close aria-label="Fechar fotografia">×</button></div>
+ <img alt="">
+ <div class="tools"><button id="previous" aria-label="Foto anterior">←</button><p aria-live="polite"></p><button id="next" aria-label="Próxima foto">→</button></div>
+</dialog>
+<script src="capitulos.js" defer></script>
 <script src="main.js" defer></script>
 </body>
 </html>

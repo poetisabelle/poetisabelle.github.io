@@ -26,6 +26,9 @@
   });
   function show(i){
     const r = reels[i];
+    if (!matchMedia('(prefers-reduced-motion: reduce)').matches) {
+      $('panel').animate([{opacity:.6,transform:'translateY(7px)'},{opacity:1,transform:'none'}],{duration:270,easing:'ease-out'});
+    }
     list.querySelectorAll('button').forEach((b,j) => b.setAttribute('aria-pressed', j===i));
     $('p-t').textContent = r.t; $('p-d').textContent = 'publicado em ' + r.d;
     $('p-v').textContent = fmt(r.v); $('p-f').textContent = fmt(r.f); $('p-s').textContent = fmt(r.s);
@@ -37,18 +40,6 @@
     $('p-x').textContent = r.x || '';
     if (matchMedia('(max-width:1024px)').matches) $('panel').scrollIntoView({behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth', block:'nearest'});
   }
-
-  // seleção da Isabelle: iframes de embed do Instagram, com link puro de reserva
-  const row = document.querySelector('[data-reels]');
-  row.dataset.reels.split(' ').filter(id => /^[A-Za-z0-9_-]{5,20}$/.test(id)).forEach((id, i) => {
-    const f = document.createElement('iframe');
-    f.src = `https://www.instagram.com/reel/${id}/embed/`;
-    f.title = `Reel ${i + 1} da seleção da Isabelle, no Instagram`;
-    f.loading = 'lazy'; f.allow = 'encrypted-media; picture-in-picture'; f.setAttribute('allowfullscreen', '');
-    f.referrerPolicy = 'strict-origin-when-cross-origin';
-    f.setAttribute('sandbox', 'allow-scripts allow-same-origin allow-popups allow-popups-to-escape-sandbox');
-    row.appendChild(f);
-  });
 
   // setas das faixas que deslizam para o lado
   const still = matchMedia('(prefers-reduced-motion: reduce)');
@@ -82,4 +73,25 @@
   addEventListener('scroll', onScroll, {passive: true});
   addEventListener('resize', onScroll);
   reveal();
+})();
+
+(() => {
+  const button = document.querySelector('.menu-btn');
+  const nav = button.closest('nav');
+  function closeMenu() {
+    if (button.getAttribute('aria-expanded') === 'true') button.click();
+  }
+  document.addEventListener('keydown', e => {
+    if (e.key === 'Escape' && button.getAttribute('aria-expanded') === 'true') {
+      closeMenu();
+      button.focus();
+    }
+  });
+  document.addEventListener('click', e => {
+    if (!nav.contains(e.target)) closeMenu();
+  });
+  nav.addEventListener('focusout', e => {
+    if (e.relatedTarget && !nav.contains(e.relatedTarget)) closeMenu();
+  });
+  matchMedia('(max-width:800px)').addEventListener('change', closeMenu);
 })();

@@ -1,0 +1,65 @@
+﻿html{scroll-snap-type:none}
+.hero{--cream:#f7ecdb;--accent:#f3c48e;background:#190f14;color:var(--cream);isolation:isolate}
+.portrait{position:absolute;right:0;top:0;width:62%;height:100%;object-fit:cover;object-position:50% 32%;z-index:-2}
+.hero:before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#190f14 0%,#190f14 38%,rgba(25,15,20,.83) 46%,transparent 69%),linear-gradient(180deg,#10080ccf,transparent 24%,transparent 56%,#130b10f7 100%);z-index:-1}
+.nav{min-height:82px;border-bottom:1px solid #f9e6c833;padding-inline:0;margin-inline:5.5vw}
+.nav ul a{color:var(--cream);text-shadow:0 1px 5px #140c09}
+.nav .wordmark{font:500 1.8rem/1 var(--serif)}
+.wordmark:before{content:"✦";font-size:.68em;color:var(--accent);margin-right:12px}
+.hero-body{padding:0 5.5vw;display:flex;flex:1;flex-direction:column;justify-content:space-between;gap:36px}
+.hero-body>div{display:block;margin-block:auto;padding-top:clamp(40px,7vh,110px)}
+.folio{display:flex;align-items:center;gap:14px;font:500 .7rem/1.4 var(--sans);letter-spacing:.2em;text-transform:uppercase;color:var(--accent);margin:0 0 26px}
+.folio:before{content:"";width:40px;height:1px;background:currentColor}
+.hero h1{font-size:clamp(3rem,min(6.3vw,10.5vh),7.8rem);letter-spacing:-.05em;line-height:1.01;max-width:none}
+.hero em{font-family:var(--serif);color:var(--accent);font-weight:400}
+.hero .lead{font-size:clamp(1rem,1.36vw,1.32rem);line-height:1.55;max-width:36ch;margin-top:24px;color:#e5d8d4}
+.hero .btn{background:var(--cream);color:#27141b;gap:22px;font-size:.93rem;font-weight:500;padding:0 22px;min-height:52px}
+.hero .btn span{font-size:1.25em}
+.hero .btn:hover{background:var(--accent)}
+.hero .tlink{font-size:.93rem}
+.hero .hero-stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));width:100%;border-top:1px solid #fff3;gap:22px;padding:clamp(18px,3vh,38px) 0 clamp(24px,4vh,54px)}
+.hero .hero-stats li{display:flex;align-items:center;gap:1.2vw}
+.hero-stats .num{font-size:clamp(2rem,3.25vw,4.6rem);color:var(--cream);white-space:nowrap;font-family:var(--serif);font-weight:500}
+.hero-stats li span{line-height:1.4;max-width:17ch;color:#e3d8d4;font-size:.86rem}
+:focus-visible{outline:3px solid currentColor;outline-offset:5px}
+.nav ul a:hover,.nav ul a:focus-visible{color:var(--accent)}
+@media(prefers-reduced-motion:no-preference){
+ .portrait{animation:develop 1.25s var(--ease) both}
+ @keyframes develop{from{opacity:.35;transform:scale(1.04)}to{opacity:1;transform:none}}
+ .hero .btn span{transition:transform .28s var(--ease)}
+ .hero .btn:is(:hover,:focus-visible) span{transform:translate(3px,-3px)}
+}
+@media(max-width:1050px){
+ .hero .hero-stats li{flex-direction:column;align-items:flex-start;gap:6px}
+ .nav ul{gap:16px}
+ .hero .lead{max-width:32ch}
+}
+@media(max-width:800px){
+ .nav{min-height:60px;padding:8px 0}
+ .nav .wordmark{font-size:1.45rem}
+ .menu-btn{display:block}
+ .nav ul{display:none;position:absolute;inset:58px 0 auto;flex-direction:column;gap:0;background:#24151c;padding:8px 22px;border-radius:8px;max-height:74svh;overflow:auto}
+ .nav ul.open{display:flex}
+ .nav ul a{display:block;padding:12px 0}
+ .portrait{width:100%;height:clamp(300px,53svh,600px);object-position:center 32%}
+ .hero:before{height:clamp(300px,53svh,600px);background:linear-gradient(#10080cbf,transparent 32%,transparent 48%,#190f14 100%)}
+ .hero-body{gap:26px;justify-content:flex-start}
+ .hero-body>div{padding-top:calc(clamp(300px,53svh,600px) * .79 - 60px);margin:0}
+ .folio{margin-bottom:14px;font-size:.62rem}
+ .hero h1{font-size:clamp(2.1rem,11.25vw,4.5rem);line-height:1.03}
+ .hero .lead{margin-top:16px;max-width:38ch;font-size:1rem}
+ .hero .acts{margin-top:20px}
+ .hero .hero-stats{gap:10px;padding:18px 0 28px;grid-template-columns:1.2fr 1fr 1fr}
+ .hero .hero-stats li:first-child{grid-column:auto}
+ .hero-stats .num{font-size:clamp(1.45rem,7vw,2.6rem)}
+ .hero-stats li span{font-size:.76rem;overflow-wrap:anywhere}
+ .hero .btn{min-height:48px}
+}
+@media(max-width:360px){.contact .mail,.contact .mail span{overflow-wrap:anywhere;white-space:normal;max-width:100%}}
+@media(prefers-reduced-motion:reduce){.hero *{transition:none!important;animation:none!important}}
+@media(max-width:400px){
+ .ledger,.pgrid{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .ledger>div,.pgrid>div,.pgrid dd,.ledger dt,.pgrid dt{min-width:0;overflow-wrap:anywhere}
+ .ledger dd{font-size:1.28rem}
+}
+@media(min-width:801px) and (max-width:930px){.nav ul{gap:12px}.nav .wordmark{font-size:1.45rem}}
